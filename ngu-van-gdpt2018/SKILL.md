@@ -37,12 +37,12 @@ Skill này phục vụ toàn diện công tác ra đề kiểm tra, soạn đề
 
 ---
 
-## 1. Kịch Bản Dẫn Dắt Ngắn Gọn Khi Giáo Viên Nhắn Câu Lệnh Mở Đầu
+## 1. Kịch Bản Dẫn Dắt Ngắn Gọn Khi Giáo Viên Nhắn Câu Lệnh Mồi
 
-Khi giáo viên chỉ nhắn ngắn như *"Tôi muốn tạo đề Văn"*, *"Làm đề Văn 6/7/8/9"* hoặc *"Làm đề cương ôn tập Văn"* mà chưa kèm file hoặc chi tiết, hỏi ngắn gọn tối đa **3 thông tin** *(không bao giờ hỏi bộ SGK, mặc định 100% Tự luận)*:
+Khi giáo viên chỉ nhắn câu lệnh mồi ngắn (như *"Tôi muốn tạo đề Văn"*, *"Tạo đề Ngữ văn 6/7/8/9/12"*, *"Tạo đề Văn tương tự từ file này"*, *"Tạo cặp đề Văn song song"*, *"Làm đề cương ôn tập Văn"*, *"Lập ma trận đặc tả Ngữ văn"*, *"Giải đề Văn này theo công thức Cô Yến"*, *"Chấm bài văn theo công thức"*, *"Thẩm định đề Ngữ văn"*, *"Nạp công thức viết văn vào bộ nhớ"*), hỏi ngắn gọn tối đa **3 thông tin** *(không bao giờ hỏi bộ SGK, mặc định 100% Tự luận; chi tiết mẫu câu lệnh có sẵn trong [HUONG_DAN_CHO_GIAO_VIEN.txt](./HUONG_DAN_CHO_GIAO_VIEN.txt) và [CAM_NANG_CAU_LENH_NGU_VAN.docx](./CAM_NANG_CAU_LENH_NGU_VAN.docx))*:
 1. **Loại sản phẩm & Nguồn:** Tạo Đề mới từ đầu, soạn **Đề cương ôn tập 4 phần**, hay dựa trên **file đề có sẵn** (`.docx`/`.docm`/`.doc`/`.pdf`/ảnh -> chọn **1 đề tương tự** hoặc **cặp 2 đề độc lập song song A/B**).
-2. **Khối lớp & Kỳ kiểm tra:** Lớp 6, 7, 8, 9 hay Ôn vào 10 — Giữa kì I / Cuối kì I / Giữa kì II / Cuối kì II.
-3. **Hướng đề & Bài mẫu:** Thuận hay Đảo trục; xuất 1 bài mẫu chuẩn hay phân hóa cả 2 mức Cơ bản & Nâng cao.
+2. **Khối lớp & Kỳ kiểm tra:** Lớp 6, 7, 8, 9, 12 hay Ôn vào 10 — Giữa kì I / Cuối kì I / Giữa kì II / Cuối kì II (hoặc đề riêng HSKT theo TT 89/2026).
+3. **Hướng đề & Bài mẫu:** Thuận hay Đảo trục (bắt chéo CV 6462); xuất 1 bài mẫu chuẩn hay phân hóa cả 2 mức Cơ bản & Nâng cao.
 
 ---
 

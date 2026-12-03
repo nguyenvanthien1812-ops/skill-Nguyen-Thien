@@ -36,7 +36,7 @@ Kho lưu trữ tích hợp đầy đủ **Trọn bộ 5 Kỹ năng (Skill) cốt
 5. 📖 **`ngu-van-gdpt2018` — Chuyên Gia Đề Thi, Đề Cương & Chấm Văn GDPT 2018**:
    - Biên soạn đề kiểm tra **100% Tự luận (`0% Trắc nghiệm`)** cho cả 4 khối 6, 7, 8, 9 & Lớp 12; chuẩn **Kết nối tri thức với cuộc sống**, **Công văn `6462/SGDĐT-GDMNPT`** (bắt chéo Đọc–Viết, `~1.000 chữ`, ma trận `22,5/35/42,5` cho Lớp 9 & 12; `25/35/40` cho Lớp 6–8).
    - Tích hợp **30 công thức chấm ý** (ưu tiên hệ Cô Yến ôn vào 10 & barem 5 mục `a–đ` Lớp 6–8), tạo Đề tương tự / Cặp Đề Song Song A–B từ `.docx/.docm/.doc`, soạn Đề cương ôn tập 4 phần, tách 3 file Word sạch và kiểm toán `0%` dấu vết AI.
-   - Hoặc cài riêng lẻ bằng tệp nén **`ngu-van-gdpt2018.zip`**.
+   - Kèm sẵn bộ câu lệnh mồi & hướng dẫn sử dụng chi tiết tại **`ngu-van-gdpt2018/CAM_NANG_CAU_LENH_NGU_VAN.docx`** hoặc cài riêng lẻ bằng tệp nén **`ngu-van-gdpt2018.zip`**.
 
 ---
 

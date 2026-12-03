@@ -6,12 +6,15 @@
 
 Kính gửi Quý Thầy/Cô,
 
-Bộ skill phiên bản v4.1 tích hợp trọn vẹn **Công văn 6462/SGDĐT-GDMNPT** và hồ sơ
+Bộ skill phiên bản v4.1 tích hợp trọn vẹn Công văn 6462/SGDĐT-GDMNPT và hồ sơ
 đề thi chuẩn của Trường cho CẢ 4 KHỐI 6, 7, 8, 9 (và Lớp 12): 100% TỰ LUẬN (không
 còn câu trắc nghiệm ở giữa kỳ và cuối kỳ), soạn Đề cương ôn tập 4 phần, tạo Đề
 tương tự / Cặp Đề song song (Đề A - Đề B) từ file .docx/.docm/.doc/.pdf/ảnh có
 sẵn, Ma trận chuẩn (25/35/40 cho khối 6-8; 22,5/35/42,5 11 cột CV 6462 cho khối
 9 & 12), Hướng dẫn chấm 5 mục a-đ và 2 file Bài mẫu (0% mùi AI).
+
+Xem bản trình bày đẹp có bảng biểu để copy nhanh tại file Word đính kèm:
+[ CAM_NANG_CAU_LENH_NGU_VAN.docx ]
 
 --------------------------------------------------------------------------------
 PHẦN I: CÀI ĐẶT NHANH TRONG 2 BƯỚC (CHỈ LÀM 1 LẦN TRÊN MÁY TÍNH)
@@ -27,64 +30,96 @@ Bước 2: Nhấp đúp chuột vào file [ NAP_VAO_ANTIGRAVITY.bat ]
     trước đó vẫn được giữ nguyên 100%!
 
 --------------------------------------------------------------------------------
-PHẦN II: GIẢI ĐÁP 4 TÌNH HUỐNG THỰC TẾ KHI THẦY/CÔ RA ĐỀ VÀ SOẠN ĐỀ CƯƠNG
+PHẦN II: NHÓM CÂU LỆNH MỒI NGẮN GỌN (NHẮN 1 CÂU ĐỂ KÍCH HOẠT SKILL)
+--------------------------------------------------------------------------------
+Khi chưa muốn gõ dài, Thầy/Cô chỉ cần nhắn 1 trong các câu mồi sau vào ô chat,
+AI sẽ tự kích hoạt đúng chuyên gia Ngữ văn (mặc định SGK Kết nối tri thức và
+100% Tự luận) và hỏi lại đúng 3 thông tin cần thiết:
+  1. "Tôi muốn tạo đề Văn" hoặc "Tạo đề Ngữ văn 6/7/8/9/12"
+  2. "Tạo đề Văn tương tự từ file này" hoặc "Tạo cặp đề Văn song song"
+  3. "Làm đề cương ôn tập Văn" hoặc "Tạo đề cương ôn tập Ngữ văn"
+  4. "Lập ma trận đặc tả Ngữ văn"
+  5. "Viết bài mẫu theo công thức" hoặc "Giải đề Văn này theo công thức Cô Yến"
+  6. "Chấm bài văn theo công thức"
+  7. "Thẩm định đề Ngữ văn"
+  8. "Nạp công thức viết văn vào bộ nhớ"
+  9. "Tạo đề ôn thi vào 10 môn Văn" hoặc "Tạo đề học sinh giỏi Văn"
+
+--------------------------------------------------------------------------------
+PHẦN III: BỘ CÂU LỆNH MẪU ĐẦY ĐỦ CHO TỪNG TÌNH HUỐNG (COPY DÁN DÙNG NGAY)
 --------------------------------------------------------------------------------
 
 1. TẠO ĐỀ TƯƠNG TỰ HOẶC CẶP ĐỀ SONG SONG TỪ FILE ĐỀ CÓ SẴN (.docx/.docm/.doc/.pdf/ảnh):
-   - Cách làm: Thầy/Cô kéo thả trực tiếp file Word (.docx/.docm/.doc), PDF hoặc ảnh
-     đề gốc vào khung chat Antigravity rồi nhắn theo 1 trong 2 mẫu:
+   (Kéo thả trực tiếp file đề gốc vào khung chat Antigravity rồi dán câu lệnh)
 
-   + Muốn ra ĐỀ TƯƠNG TỰ (giữ chuẩn Ma trận 100% Tự luận & tỷ lệ điểm của trường,
-     thay ngữ liệu mới ngoài SGK và biến hóa đa dạng câu hỏi Đọc hiểu + Viết):
-     "Đọc file đề gốc này, giữ nguyên khung Ma trận và phân bổ điểm (100% Tự luận),
-      tạo cho tôi 1 đề tương tự (hoặc 2 đề tương tự) biến hóa đa dạng câu hỏi,
-      xuất đủ 3 file Word (Đề + HDC mở, Bài mẫu sạch, Phân tích bước ăn điểm)."
+   + Tạo 1 Đề tương tự (giữ khung Ma trận & điểm chuẩn Trường/Sở, thay ngữ liệu mới):
+     Đọc file đề gốc này, giữ nguyên khung Ma trận và phân bổ điểm (100% Tự luận),
+     tạo cho tôi 1 đề tương tự biến hóa đa dạng câu hỏi, dùng ngữ liệu mới 100%
+     ngoài SGK Kết nối tri thức và xuất đủ 3 file Word (Đề + HDC mở, Bài mẫu sạch,
+     Phân tích bước ăn điểm).
 
-   + Muốn ra CẶP ĐỀ ĐỘC LẬP SONG SONG (Đề A và Đề B kiểm tra chung 1 ca thi để
-     chống nhìn bài, chung 1 Ma trận - Đặc tả nhưng 2 ngữ liệu khác hẳn nhau):
-     "Từ file đề mẫu này, tạo cho tôi 1 cặp đề độc lập song song 100% Tự luận (Đề A
-      và Đề B) chung Ma trận - Đặc tả, dùng 2 ngữ liệu khác nhau ngoài SGK cùng thể
-      loại và tương đương độ khó, xuất đủ Đáp án & Bài mẫu cho cả 2 đề."
+   + Tạo Cặp Đề Độc Lập Song Song (Đề A & Đề B chống nhìn bài cùng ca thi):
+     Từ file đề mẫu này, tạo cho tôi 1 cặp đề độc lập song song 100% Tự luận (Đề A
+     và Đề B) chung 1 Ma trận - Đặc tả, dùng 2 ngữ liệu khác nhau ngoài SGK cùng thể
+     loại và tương đương độ khó, xuất đủ Đáp án và Bài mẫu cho cả 2 đề.
 
-2. RA ĐỀ KIỂM TRA 100% TỰ LUẬN CHO CẢ 4 KHỐI 6, 7, 8, 9 (KẾT NỐI TRI THỨC):
-   Skill đã khóa 100% Tự luận (7 câu = 10,0 điểm) cho cả 4 khối 6, 7, 8, 9
-   (tự động tránh trùng văn bản SGK KNTT và không ra nhầm thể loại học kỳ sau):
+2. RA ĐỀ KIỂM TRA 100% TỰ LUẬN THEO TỪNG KHỐI (6, 7, 8, 9 & LỚP 12):
 
-   - Mẫu lệnh Lớp 6 (Giữa/Cuối HK1 - Ma trận 25/35/40):
-     "Tạo cho tôi đề Giữa kì 1 Ngữ văn 6 Kết nối tri thức (100% Tự luận: 5 câu Đọc
-      hiểu thơ 5 chữ ngoài SGK = 4,0đ, Câu 1 Viết đoạn 7-10 câu cảm nhận hình ảnh
-      thơ = 2,0đ, Câu 2 Bài văn kể lại trải nghiệm = 4,0đ), xuất đủ 3 file Word."
+   - Lớp 6 (Giữa/Cuối HK1 - Ma trận 25/35/40):
+     Tạo cho tôi đề Giữa kì 1 Ngữ văn 6 Kết nối tri thức (100% Tự luận: 5 câu Đọc
+     hiểu thơ 5 chữ ngoài SGK = 4,0đ, Câu 1 Viết đoạn 7-10 câu cảm nhận hình ảnh
+     thơ = 2,0đ, Câu 2 Bài văn kể lại trải nghiệm đáng nhớ = 4,0đ), xuất đủ 3 file Word.
 
-   - Mẫu lệnh Lớp 7 (Giữa/Cuối HK1 - Ma trận 25/35/40):
-     "Tạo cho tôi cặp đề song song (Đề A và Đề B) Giữa kì 1 Ngữ văn 7 (100% Tự luận:
-      5 câu Đọc hiểu thơ 4 chữ ngoài SGK = 4,0đ, Câu 1 Viết đoạn NLXH 7-10 câu = 2,0đ,
-      Câu 2 Viết đoạn 300 chữ cảm xúc bài thơ = 4,0đ), xuất đủ Đề - HDC và Bài mẫu."
+   - Lớp 7 (Giữa/Cuối HK1 - Ma trận 25/35/40):
+     Tạo cho tôi cặp đề song song (Đề A và Đề B) Giữa kì 1 Ngữ văn 7 Kết nối tri thức
+     (100% Tự luận: 5 câu Đọc hiểu thơ 4 chữ ngoài SGK = 4,0đ, Câu 1 Viết đoạn NLXH
+     7-10 câu = 2,0đ, Câu 2 Đoạn văn ~300 chữ cảm xúc bài thơ = 4,0đ), xuất đủ Đề - HDC
+     và Bài mẫu.
 
-   - Mẫu lệnh Lớp 8 (Giữa/Cuối HK1 - Ma trận 25/35/40, tuyệt đối chưa ra thơ tự do):
-     "Tạo cho tôi đề Giữa kì 1 Ngữ văn 8 (100% Tự luận: 5 câu Đọc hiểu Thơ Đường luật
-      thất ngôn bát cú ngoài SGK = 4,0đ, Câu 1 Đoạn văn 200 chữ cảm nhận thơ = 2,0đ,
-      Câu 2 Bài văn kể lại chuyến đi tham quan di tích lịch sử, văn hóa = 4,0đ),
-      xuất đủ 3 file Word."
+   - Lớp 8 (Giữa HK1 khóa Thơ Đường luật / Truyện lịch sử, Ma trận 25/35/40):
+     Tạo cho tôi đề Giữa kì 1 Ngữ văn 8 Kết nối tri thức (100% Tự luận, Ma trận
+     25/35/40: 5 câu Đọc hiểu Thơ Đường luật thất ngôn bát cú ngoài SGK = 4,0đ, Câu 1
+     Đoạn văn 200 chữ cảm nhận thơ = 2,0đ, Câu 2 Bài văn kể lại chuyến đi tham quan
+     di tích lịch sử, văn hóa = 4,0đ), xuất đủ 3 file Word theo barem 5 mục a-đ.
 
-   - Mẫu lệnh Lớp 9 (Cuối kì 1 khóa cứng Truyện truyền kì & Thơ song thất lục bát):
-     "Tạo cho tôi đề Cuối kì 1 Ngữ văn 9 (100% Tự luận: ngữ liệu Truyện truyền kì hoặc
-      Thơ song thất lục bát ngoài SGK, ma trận 22,5/35/42,5), biến hóa đa dạng câu hỏi
-      và xuất đủ 3 file Word (bài mẫu sạch chia 2 mức Cơ bản & Nâng cao)."
+   - Lớp 9 chuẩn Công văn 6462/SGDĐT-GDMNPT (Cuối HK1 - Ma trận 11 cột 22,5/35/42,5):
+     Tạo cho tôi đề Cuối kì 1 Ngữ văn 9 theo đúng Công văn 6462 (100% Tự luận, bảng
+     Ma trận 11 cột 22,5/35/42,5, ngữ liệu Truyện truyền kì hoặc Thơ song thất lục bát
+     ngoài SGK Kết nối tri thức, bắt chéo Đoạn NLVH 200 chữ và Bài NLXH 600 chữ, tổng
+     văn bản gọn ~1.000 chữ, 1 câu Tiếng Việt 1,0đ ở mức Thông hiểu). Xuất đủ 3 file Word
+     (bài mẫu sạch chia 2 mức Cơ bản và Nâng cao).
+
+   - Lớp 9 Cuối HK2 / Ôn vào 10 & Lớp 12 (theo trục đảo bắt chéo Công văn 6462):
+     Tạo cho tôi đề Cuối kì 2 Ngữ văn 9 (hoặc Ngữ văn 12) theo trục đảo Công văn 6462:
+     Đọc hiểu Văn bản NLXH hoặc Văn bản thông tin ngoài SGK (4,0đ), bắt chéo sang
+     Câu 1 Đoạn NLXH 200 chữ (2,0đ) và Câu 2 Bài văn NLVH 600 chữ (4,0đ), bảng Ma trận
+     11 cột 22,5/35/42,5, tổng dung lượng ~1.000 chữ, xuất đủ 3 file Word.
+
+   - Đề riêng cho Học sinh khuyết tật học hòa nhập (Điều 17 Thông tư 89/2026):
+     Dựa trên đề Ngữ văn này, điều chỉnh giúp tôi 1 bản đề riêng cho học sinh khuyết
+     tật học hòa nhập theo Điều 17 Thông tư 89/2026 (giảm tải câu hỏi, giữ đúng mạch
+     kiến thức).
 
 3. SOẠN ĐỀ CƯƠNG ÔN TẬP NGỮ VĂN 4 PHẦN (A - B - C - D):
-   - Mẫu lệnh:
-     "Soạn cho tôi Đề cương ôn tập Giữa kì 1 (hoặc Cuối kì 1) Ngữ văn lớp [6/7/8/9]
-      Kết nối tri thức gồm 4 phần: A. Trọng tâm Đọc hiểu; B. Hệ thống Thực hành Tiếng
-      Việt; C. Định hướng Tập làm văn; D. Bộ 2 Đề luyện tập 100% Tự luận kèm Gợi ý
-      hướng dẫn trả lời chi tiết, xuất ra file Word sạch đẹp 0% dấu vết AI."
+   Soạn cho tôi Đề cương ôn tập Giữa kì 1 (hoặc Cuối kì 1) Ngữ văn lớp [6/7/8/9]
+   Kết nối tri thức gồm 4 phần: A. Trọng tâm Đọc hiểu; B. Hệ thống Thực hành Tiếng
+   Việt; C. Định hướng Tập làm văn; D. Bộ 2 Đề luyện tập 100% Tự luận kèm Gợi ý
+   hướng dẫn trả lời chi tiết, xuất ra file Word sạch đẹp 0% dấu vết AI.
 
-4. GIẢI ĐỀ CÓ SẴN, CHẤM BÀI HỌC SINH & NẠP CÔNG THỨC RIÊNG:
-   - Giải đề có sẵn để gửi học sinh ôn:
-     "Giải đề Ngữ văn này bám đúng công thức trong bộ nhớ, tách riêng 1 file
-      Bài mẫu sạch giàu cảm xúc và 1 file Phân tích bước ăn điểm."
-   - Chấm bài làm của học sinh:
-     "Chấm bài làm này của học sinh theo công thức trong bộ nhớ và xuất Phiếu
-      chấm bài Word giúp tôi."
-   - Nạp thêm công thức riêng của Thầy/Cô:
-     "Nạp công thức viết đoạn/bài văn này vào bộ nhớ môn Ngữ văn với hồ sơ cô [Tên]."
+4. GIẢI ĐỀ, THẨM ĐỊNH ĐỀ, CHẤM BÀI HỌC SINH & NẠP CÔNG THỨC RIÊNG:
+   - Giải đề có sẵn để dạy / gửi học sinh:
+     Giải đề Ngữ văn này bám đúng công thức trong bộ nhớ, tách riêng 1 file Bài mẫu
+     sạch giàu cảm xúc (2 mức Cơ bản - Nâng cao) và 1 file Phân tích bước ăn điểm.
+
+   - Thẩm định đề / đáp án có sẵn:
+     Thẩm định file đề Ngữ văn này theo chuẩn Kết nối tri thức, khóa 100% Tự luận,
+     tỉ lệ Ma trận (25/35/40 hoặc 22,5/35/42,5 CV 6462) và kiểm tra dấu vết AI giúp tôi.
+
+   - Chấm bài làm của học sinh theo 30 công thức:
+     Chấm bài làm này của học sinh theo công thức trong bộ nhớ (đối chiếu đủ các bước
+     và dung lượng) rồi gợi ý cách sửa câu văn cho hay hơn.
+
+   - Nạp thêm công thức riêng của Thầy/Cô vào bộ nhớ lâu dài:
+     Nạp công thức viết đoạn/bài văn này vào bộ nhớ môn Ngữ văn với hồ sơ cô [Tên]
+     để dùng làm mặc định cho các lần tạo đề và giải đề sau.
 ================================================================================

@@ -17,4 +17,4 @@ Bộ công cụ chuyên sâu toàn diện dành cho giáo viên Ngữ văn (tr�
 ## Cài đặt nhanh 1-click trên máy mới
 1. Nhấp đúp `cai_dat_tu_dong.bat` (cài môi trường Python & thư viện `python-docx`, `pymupdf` trong 1 lần đầu).
 2. Nhấp đúp `NAP_VAO_ANTIGRAVITY.bat` để nạp skill vào `%USERPROFILE%\.gemini\config\skills\ngu-van-gdpt2018` (giữ nguyên toàn bộ công thức riêng giáo viên đã thêm).
-3. Xem nhanh các câu lệnh mẫu cho từng tình huống tại [HUONG_DAN_CHO_GIAO_VIEN.txt](./HUONG_DAN_CHO_GIAO_VIEN.txt).
+3. Xem nhanh toàn bộ các câu lệnh mồi & câu lệnh mẫu cho từng tình huống tại [HUONG_DAN_CHO_GIAO_VIEN.txt](./HUONG_DAN_CHO_GIAO_VIEN.txt) hoặc bản Word [CAM_NANG_CAU_LENH_NGU_VAN.docx](./CAM_NANG_CAU_LENH_NGU_VAN.docx).
