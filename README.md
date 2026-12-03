@@ -5,9 +5,9 @@
 
 ---
 
-## 🗂️ TỔNG QUAN TRỌN BỘ 4 SIÊU SKILL
+## 🗂️ TỔNG QUAN TRỌN BỘ 5 SIÊU SKILL
 
-Kho lưu trữ tích hợp đầy đủ **Trọn bộ 4 Kỹ năng (Skill) cốt lõi** phục vụ toàn diện công tác giảng dạy của giáo viên:
+Kho lưu trữ tích hợp đầy đủ **Trọn bộ 5 Kỹ năng (Skill) cốt lõi** phục vụ toàn diện công tác giảng dạy của giáo viên:
 
 1. 📝 **`tao-de-toan-tuong-tu` — Siêu Trợ Lý Tạo Đề & Thẩm Định Đề Kiểm Tra**:
    - Tạo đề tương tự (song song) từ đề gốc PDF/Word/ảnh; lập Ma trận & Bản đặc tả chuẩn Bộ GD&ĐT.
@@ -33,6 +33,11 @@ Kho lưu trữ tích hợp đầy đủ **Trọn bộ 4 Kỹ năng (Skill) cốt
    - Đồng nhất nhân vật thầy/cô giáo xuyên suốt các clip 10 giây.
    - Kỹ thuật Prompt không chữ (No-Text Prompting) chống lỗi font AI, đảm bảo an toàn chính sách kiểm duyệt 100%.
 
+5. 📖 **`ngu-van-gdpt2018` — Chuyên Gia Đề Thi, Đề Cương & Chấm Văn GDPT 2018**:
+   - Biên soạn đề kiểm tra **100% Tự luận (`0% Trắc nghiệm`)** cho cả 4 khối 6, 7, 8, 9 & Lớp 12; chuẩn **Kết nối tri thức với cuộc sống**, **Công văn `6462/SGDĐT-GDMNPT`** (bắt chéo Đọc–Viết, `~1.000 chữ`, ma trận `22,5/35/42,5` cho Lớp 9 & 12; `25/35/40` cho Lớp 6–8).
+   - Tích hợp **30 công thức chấm ý** (ưu tiên hệ Cô Yến ôn vào 10 & barem 5 mục `a–đ` Lớp 6–8), tạo Đề tương tự / Cặp Đề Song Song A–B từ `.docx/.docm/.doc`, soạn Đề cương ôn tập 4 phần, tách 3 file Word sạch và kiểm toán `0%` dấu vết AI.
+   - Hoặc cài riêng lẻ bằng tệp nén **`ngu-van-gdpt2018.zip`**.
+
 ---
 
 ## 📦 HƯỚNG DẪN CÀI ĐẶT 1-CLICK DÀNH CHO GIÁO VIÊN
@@ -41,7 +46,7 @@ Kho lưu trữ tích hợp đầy đủ **Trọn bộ 4 Kỹ năng (Skill) cốt
 1. Tải file **`Bo-Cong-Cu-Giao-Vien-Nguyen-Thien.zip`** về máy tính.
 2. Nhấp chuột phải chọn **Extract All... (Giải nén)**.
 3. Nhấp đúp chuột vào file **`CAI_DAT_TAT_CA.bat`**.
-   *(Hệ thống sẽ tự động cài toàn bộ 4 Skill vào Google Antigravity của thầy cô trong 2 giây).*
+   *(Hệ thống sẽ tự động cài toàn bộ 5 Skill vào Google Antigravity của thầy cô trong 2 giây).*
 
 ### Cách 2: Đồng bộ trực tiếp từ GitHub
 ```bash
@@ -60,6 +65,7 @@ Sau khi cài đặt xong, giáo viên chỉ cần mở Google Antigravity lên v
 * **Soạn giáo án:** *"Tôi muốn soạn giáo án tích hợp năng lực số...", "Chèn NLS vào file này..."*
 * **Làm slide:** *"Soạn bài giảng slide PowerPoint từ file này..."*
 * **Video khởi động:** *"Tôi muốn làm video khởi động bài học..."*
+* **Môn Ngữ văn:** *"Tạo đề Ngữ văn 9 chuẩn CV 6462..."*, *"Soạn đề cương ôn tập Ngữ văn 8..."*, *"Tạo cặp đề song song Ngữ văn..."*
 
 ---
 

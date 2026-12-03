@@ -29,15 +29,21 @@ set "DIR4=%USERPROFILE%\.gemini\config\skills\tao-video-khoi-dong-bai-hoc"
 if not exist "%DIR4%" mkdir "%DIR4%"
 xcopy "%~dp0tao-video-khoi-dong-bai-hoc\*" "%DIR4%\" /E /I /Y /Q >nul
 
+echo [*] Dang cai dat Skill 5: Chuyen Gia Ngu Van GDPT 2018 (ngu-van-gdpt2018)...
+set "DIR5=%USERPROFILE%\.gemini\config\skills\ngu-van-gdpt2018"
+if not exist "%DIR5%" mkdir "%DIR5%"
+xcopy "%~dp0ngu-van-gdpt2018\*" "%DIR5%\" /E /I /Y /Q >nul
+
 echo.
 echo ====================================================================
-echo   🎉 [HOÀN TẤT] ĐÃ CÀI ĐẶT THÀNH CÔNG TRỌN BỘ 4 SKILL VÀO ANTIGRAVITY!
+echo   🎉 [HOÀN TẤT] ĐÃ CÀI ĐẶT THÀNH CÔNG TRỌN BỘ 5 SKILL VÀO ANTIGRAVITY!
 echo.
 echo   Mở Google Antigravity lên và trải nghiệm ngay:
 echo   1. Tạo đề / Thẩm định đề: Nhắn "Tạo đề tương tự..." hoặc "Thẩm định đề thi..."
 echo   2. Soạn giáo án NLS:     Nhắn "Tôi muốn soạn giáo án..." hoặc kéo thả file Word
 echo   3. Tạo slide bài giảng:  Nhắn "Tạo slide bài giảng..." hoặc kéo thả SGK
 echo   4. Video khởi động:      Nhắn "Tôi muốn tạo video khởi động..."
+echo   5. Môn Ngữ văn 6-12:     Nhắn "Tạo đề Ngữ văn 9..." hoặc "Soạn đề cương Ngữ văn 8..."
 echo ====================================================================
 echo.
 pause

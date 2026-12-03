@@ -34,6 +34,10 @@ set "DIR4=%USERPROFILE%\.gemini\config\skills\tao-video-khoi-dong-bai-hoc"
 if not exist "%DIR4%" mkdir "%DIR4%"
 if exist "%~dp0tao-video-khoi-dong-bai-hoc" xcopy "%~dp0tao-video-khoi-dong-bai-hoc\*" "%DIR4%\" /E /I /Y /Q >nul
 
+set "DIR5=%USERPROFILE%\.gemini\config\skills\ngu-van-gdpt2018"
+if not exist "%DIR5%" mkdir "%DIR5%"
+if exist "%~dp0ngu-van-gdpt2018" xcopy "%~dp0ngu-van-gdpt2018\*" "%DIR5%\" /E /I /Y /Q >nul
+
 echo.
 echo ====================================================================
 echo   🎉 [HOÀN TẤT] ĐÃ CẬP NHẬT TOÀN BỘ TÍNH NĂNG MỚI NHẤT THÀNH CÔNG!

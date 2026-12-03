@@ -1,0 +1,90 @@
+================================================================================
+  HƯỚNG DẪN CÀI ĐẶT VÀ SỬ DỤNG SKILL NGỮ VĂN GDPT 2018 (v4.1)
+  (Chuẩn Công văn 6462/SGDĐT-GDMNPT & 100% Tự luận 4 khối 6, 7, 8, 9 - KNTT)
+  Tác giả: Thầy Nguyễn Văn Thiện - THCS Ứng Hòe
+================================================================================
+
+Kính gửi Quý Thầy/Cô,
+
+Bộ skill phiên bản v4.1 tích hợp trọn vẹn **Công văn 6462/SGDĐT-GDMNPT** và hồ sơ
+đề thi chuẩn của Trường cho CẢ 4 KHỐI 6, 7, 8, 9 (và Lớp 12): 100% TỰ LUẬN (không
+còn câu trắc nghiệm ở giữa kỳ và cuối kỳ), soạn Đề cương ôn tập 4 phần, tạo Đề
+tương tự / Cặp Đề song song (Đề A - Đề B) từ file .docx/.docm/.doc/.pdf/ảnh có
+sẵn, Ma trận chuẩn (25/35/40 cho khối 6-8; 22,5/35/42,5 11 cột CV 6462 cho khối
+9 & 12), Hướng dẫn chấm 5 mục a-đ và 2 file Bài mẫu (0% mùi AI).
+
+--------------------------------------------------------------------------------
+PHẦN I: CÀI ĐẶT NHANH TRONG 2 BƯỚC (CHỈ LÀM 1 LẦN TRÊN MÁY TÍNH)
+--------------------------------------------------------------------------------
+Bước 1: Nhấp đúp chuột vào file [ cai_dat_tu_dong.bat ]
+  + Máy tính tự kiểm tra Python và cài các thư viện xuất Word (python-docx, pymupdf).
+  + Đợi hiện dòng "CAI DAT MOI TRUONG THANH CONG!" rồi bấm phím bất kì để đóng.
+
+Bước 2: Nhấp đúp chuột vào file [ NAP_VAO_ANTIGRAVITY.bat ]
+  + Tự động nạp toàn bộ skill vào Google Antigravity trên máy của Thầy/Cô
+    (đường dẫn: %USERPROFILE%\.gemini\config\skills\ngu-van-gdpt2018).
+  + Khi cập nhật bản mới sau này, toàn bộ công thức riêng của Thầy/Cô đã nạp
+    trước đó vẫn được giữ nguyên 100%!
+
+--------------------------------------------------------------------------------
+PHẦN II: GIẢI ĐÁP 4 TÌNH HUỐNG THỰC TẾ KHI THẦY/CÔ RA ĐỀ VÀ SOẠN ĐỀ CƯƠNG
+--------------------------------------------------------------------------------
+
+1. TẠO ĐỀ TƯƠNG TỰ HOẶC CẶP ĐỀ SONG SONG TỪ FILE ĐỀ CÓ SẴN (.docx/.docm/.doc/.pdf/ảnh):
+   - Cách làm: Thầy/Cô kéo thả trực tiếp file Word (.docx/.docm/.doc), PDF hoặc ảnh
+     đề gốc vào khung chat Antigravity rồi nhắn theo 1 trong 2 mẫu:
+
+   + Muốn ra ĐỀ TƯƠNG TỰ (giữ chuẩn Ma trận 100% Tự luận & tỷ lệ điểm của trường,
+     thay ngữ liệu mới ngoài SGK và biến hóa đa dạng câu hỏi Đọc hiểu + Viết):
+     "Đọc file đề gốc này, giữ nguyên khung Ma trận và phân bổ điểm (100% Tự luận),
+      tạo cho tôi 1 đề tương tự (hoặc 2 đề tương tự) biến hóa đa dạng câu hỏi,
+      xuất đủ 3 file Word (Đề + HDC mở, Bài mẫu sạch, Phân tích bước ăn điểm)."
+
+   + Muốn ra CẶP ĐỀ ĐỘC LẬP SONG SONG (Đề A và Đề B kiểm tra chung 1 ca thi để
+     chống nhìn bài, chung 1 Ma trận - Đặc tả nhưng 2 ngữ liệu khác hẳn nhau):
+     "Từ file đề mẫu này, tạo cho tôi 1 cặp đề độc lập song song 100% Tự luận (Đề A
+      và Đề B) chung Ma trận - Đặc tả, dùng 2 ngữ liệu khác nhau ngoài SGK cùng thể
+      loại và tương đương độ khó, xuất đủ Đáp án & Bài mẫu cho cả 2 đề."
+
+2. RA ĐỀ KIỂM TRA 100% TỰ LUẬN CHO CẢ 4 KHỐI 6, 7, 8, 9 (KẾT NỐI TRI THỨC):
+   Skill đã khóa 100% Tự luận (7 câu = 10,0 điểm) cho cả 4 khối 6, 7, 8, 9
+   (tự động tránh trùng văn bản SGK KNTT và không ra nhầm thể loại học kỳ sau):
+
+   - Mẫu lệnh Lớp 6 (Giữa/Cuối HK1 - Ma trận 25/35/40):
+     "Tạo cho tôi đề Giữa kì 1 Ngữ văn 6 Kết nối tri thức (100% Tự luận: 5 câu Đọc
+      hiểu thơ 5 chữ ngoài SGK = 4,0đ, Câu 1 Viết đoạn 7-10 câu cảm nhận hình ảnh
+      thơ = 2,0đ, Câu 2 Bài văn kể lại trải nghiệm = 4,0đ), xuất đủ 3 file Word."
+
+   - Mẫu lệnh Lớp 7 (Giữa/Cuối HK1 - Ma trận 25/35/40):
+     "Tạo cho tôi cặp đề song song (Đề A và Đề B) Giữa kì 1 Ngữ văn 7 (100% Tự luận:
+      5 câu Đọc hiểu thơ 4 chữ ngoài SGK = 4,0đ, Câu 1 Viết đoạn NLXH 7-10 câu = 2,0đ,
+      Câu 2 Viết đoạn 300 chữ cảm xúc bài thơ = 4,0đ), xuất đủ Đề - HDC và Bài mẫu."
+
+   - Mẫu lệnh Lớp 8 (Giữa/Cuối HK1 - Ma trận 25/35/40, tuyệt đối chưa ra thơ tự do):
+     "Tạo cho tôi đề Giữa kì 1 Ngữ văn 8 (100% Tự luận: 5 câu Đọc hiểu Thơ Đường luật
+      thất ngôn bát cú ngoài SGK = 4,0đ, Câu 1 Đoạn văn 200 chữ cảm nhận thơ = 2,0đ,
+      Câu 2 Bài văn kể lại chuyến đi tham quan di tích lịch sử, văn hóa = 4,0đ),
+      xuất đủ 3 file Word."
+
+   - Mẫu lệnh Lớp 9 (Cuối kì 1 khóa cứng Truyện truyền kì & Thơ song thất lục bát):
+     "Tạo cho tôi đề Cuối kì 1 Ngữ văn 9 (100% Tự luận: ngữ liệu Truyện truyền kì hoặc
+      Thơ song thất lục bát ngoài SGK, ma trận 22,5/35/42,5), biến hóa đa dạng câu hỏi
+      và xuất đủ 3 file Word (bài mẫu sạch chia 2 mức Cơ bản & Nâng cao)."
+
+3. SOẠN ĐỀ CƯƠNG ÔN TẬP NGỮ VĂN 4 PHẦN (A - B - C - D):
+   - Mẫu lệnh:
+     "Soạn cho tôi Đề cương ôn tập Giữa kì 1 (hoặc Cuối kì 1) Ngữ văn lớp [6/7/8/9]
+      Kết nối tri thức gồm 4 phần: A. Trọng tâm Đọc hiểu; B. Hệ thống Thực hành Tiếng
+      Việt; C. Định hướng Tập làm văn; D. Bộ 2 Đề luyện tập 100% Tự luận kèm Gợi ý
+      hướng dẫn trả lời chi tiết, xuất ra file Word sạch đẹp 0% dấu vết AI."
+
+4. GIẢI ĐỀ CÓ SẴN, CHẤM BÀI HỌC SINH & NẠP CÔNG THỨC RIÊNG:
+   - Giải đề có sẵn để gửi học sinh ôn:
+     "Giải đề Ngữ văn này bám đúng công thức trong bộ nhớ, tách riêng 1 file
+      Bài mẫu sạch giàu cảm xúc và 1 file Phân tích bước ăn điểm."
+   - Chấm bài làm của học sinh:
+     "Chấm bài làm này của học sinh theo công thức trong bộ nhớ và xuất Phiếu
+      chấm bài Word giúp tôi."
+   - Nạp thêm công thức riêng của Thầy/Cô:
+     "Nạp công thức viết đoạn/bài văn này vào bộ nhớ môn Ngữ văn với hồ sơ cô [Tên]."
+================================================================================

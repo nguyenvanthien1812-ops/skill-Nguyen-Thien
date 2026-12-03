@@ -1,0 +1,1182 @@
+{
+  "version": "4.2",
+  "description": "Bộ nhớ Công thức viết & chấm ý môn Ngữ văn GDPT 2018 (30 công thức đồng bộ 100% Công văn 6462/SGDĐT-GDMNPT và hồ sơ đề kiểm tra 4 khối 6-9 Kết nối tri thức 100% Tự luận: 25/35/40 cho Lớp 6-8, 22,5/35/42,5 cho Lớp 9 & 12, đúng barem 5 mục a-đ của Trường/Sở).",
+  "cv6462_khanh_hoa": {
+    "source_doc": "Công văn 6462/SGDĐT-GDMNPT (Sở GDĐT Khánh Hòa, năm học 2026-2027), Phụ lục I (Lớp 9) & Phụ lục II (Lớp 12)",
+    "lop_9_cuoi_hk1": {
+      "doc_hieu": ["Truyện truyền kì", "Thơ song thất lục bát", "Truyện thơ Nôm", "Nghị luận văn học"],
+      "viet": ["Đoạn văn (200 chữ): NLXH hoặc NLVH", "Bài văn (600 chữ): NLXH hoặc NLVH"]
+    },
+    "lop_9_cuoi_hk2": {
+      "doc_hieu": ["Truyện trinh thám", "Thơ tám chữ", "Nghị luận xã hội", "Văn bản thông tin"],
+      "viet": ["Đoạn văn (200 chữ): NLXH hoặc NLVH", "Bài văn (600 chữ): NLXH hoặc NLVH"]
+    },
+    "quy_tac_bat_cheo": {
+      "doc_van_hoc_hoac_nlvh": "Đoạn NLVH (200 chữ, 2,0đ) + Bài NLXH (600 chữ, 4,0đ)",
+      "doc_nlxh_hoac_thong_tin": "Đoạn NLXH (200 chữ, 2,0đ) + Bài NLVH (600 chữ, 4,0đ)"
+    },
+    "cau_truc_va_ma_tran": {
+      "thoi_gian_phut": 90,
+      "hinh_thuc": "100% Tự luận (7 câu = 10,0 điểm), ngữ liệu ngoài SGK, tổng độ dài ~1.000 chữ cho cả 2 phần",
+      "doc_hieu_40_pct": "5 câu: Câu 1-2 Nhận biết (0,5đ/câu = 5,0%/câu); Câu 3-4 Thông hiểu (1,0đ/câu = 10%/câu, trong đó có 1 câu Tiếng Việt); Câu 5 Vận dụng (1,0đ = 10%)",
+      "viet_60_pct": "2 câu: Câu 1 Đoạn (20% = 5,0% NB + 5,0% TH + 10,0% VD); Câu 2 Bài (40% = 7,5% NB + 10,0% TH + 22,5% VD)",
+      "ti_le_tong": {
+        "nang_luc_doc": "40% (10,0% NB | 20,0% TH | 10% VD)",
+        "nang_luc_viet": "60% (12,5% NB | 15,0% TH | 32,5% VD)",
+        "cap_do_tu_duy": "22,5% Nhận biết | 35,0% Thông hiểu | 42,5% Vận dụng"
+      }
+    }
+  },
+  "formulas": [
+    {
+      "id": "co_yen_doc_hieu_tho_nhan_biet",
+      "profile": "co_yen_van9",
+      "source": "teacher",
+      "type": "doc_hieu_nhan_biet",
+      "grade": "6-12",
+      "title": "Cô Yến - Đọc hiểu Thơ: Nhận biết thể thơ, đề tài, chủ đề, chi tiết",
+      "word_limit": "20-60 chữ",
+      "max_points": 0.5,
+      "steps": [
+        {
+          "order": 1,
+          "name": "Quan sát cấu trúc và chốt thẳng đáp án",
+          "points": "0,5 điểm",
+          "instruction": "Thể thơ: đếm số chữ từng dòng, nhận diện vần nhịp rồi chốt dứt khoát 1 thể thơ. Chi tiết/hình ảnh: trích chính xác từ ngữ trong văn bản (đủ từ 3 chi tiết trọn 0,5đ). Đề tài: phân biệt đề tài rộng và đề tài hẹp. Chủ đề: căn cứ nhan đề và yếu tố hình thức để nêu rõ phản ánh/ca ngợi/phê phán điều gì."
+        }
+      ],
+      "avoid": [
+        "Không đoán 2 thể thơ song song; không viết vòng vo."
+      ]
+    },
+    {
+      "id": "co_yen_doc_hieu_tho_bptt",
+      "profile": "co_yen_van9",
+      "source": "teacher",
+      "type": "doc_hieu_bptt",
+      "grade": "6-12",
+      "title": "Cô Yến - Đọc hiểu Thơ: Phân tích giá trị Biện pháp tu từ (2 bước - 3 phương diện)",
+      "word_limit": "70-110 chữ",
+      "max_points": 1.0,
+      "steps": [
+        {
+          "order": 1,
+          "name": "Gọi tên và chỉ ra từ ngữ biểu hiện BPTT",
+          "points": "0,25 điểm",
+          "instruction": "Gọi chính xác tên biện pháp tu từ và trích đúng từ ngữ/câu thơ thể hiện biện pháp trong dấu ngoặc kép cong."
+        },
+        {
+          "order": 2,
+          "name": "Tác dụng về hình thức diễn đạt",
+          "points": "0,25 điểm",
+          "instruction": "Làm cho câu thơ sinh động, hấp dẫn, gợi hình, gợi cảm, tạo nhịp điệu phù hợp."
+        },
+        {
+          "order": 3,
+          "name": "Tác dụng về nội dung và tư tưởng tình cảm",
+          "points": "0,5 điểm",
+          "instruction": "Nêu rõ biện pháp tái hiện hình ảnh/sự vật/con người nào, nhấn mạnh khẳng định điều gì (nội dung) và bộc lộ tình cảm, cảm xúc gì của nhân vật trữ tình/tác giả (tư tưởng)."
+        }
+      ],
+      "avoid": [
+        "Không quên trích từ ngữ biểu hiện.",
+        "Không nêu tác dụng chung chung thiếu gắn với nội dung và tình cảm tác giả."
+      ]
+    },
+    {
+      "id": "co_yen_doc_hieu_tu_ngu_hinh_anh",
+      "profile": "co_yen_van9",
+      "source": "teacher",
+      "type": "doc_hieu_hieu_cau",
+      "grade": "6-12",
+      "title": "Cô Yến - Đọc hiểu Thơ: Phân tích giá trị từ ngữ / hình ảnh / ý nghĩa câu thơ (3 tầng nghĩa)",
+      "word_limit": "70-120 chữ",
+      "max_points": 1.0,
+      "steps": [
+        {
+          "order": 1,
+          "name": "Nhận diện từ khóa / hình ảnh và ngữ cảnh",
+          "points": "0,25 điểm",
+          "instruction": "Chỉ ra từ khóa, hình ảnh quan trọng (từ loại/cấu tạo nếu hỏi từ ngữ) và đặt vào ngữ cảnh câu thơ."
+        },
+        {
+          "order": 2,
+          "name": "Giảng giải 3 tầng ý nghĩa",
+          "points": "0,5 điểm",
+          "instruction": "Tầng 1: Tái hiện hình ảnh, sự vật, con người, bức tranh gì -> Tầng 2: Nhấn mạnh, khẳng định phẩm chất/trạng thái gì -> Tầng 3: Bộc lộ tình cảm, cảm xúc gì của nhân vật trữ tình/tác giả."
+        },
+        {
+          "order": 3,
+          "name": "Đánh giá hiệu quả nghệ thuật và thông điệp",
+          "points": "0,25 điểm",
+          "instruction": "Đánh giá ngắn gọn sự tinh tế trong cách dùng từ/tạo hình của tác giả và vai trò làm nổi bật chủ đề."
+        }
+      ],
+      "avoid": [
+        "Không diễn xuôi nôm na câu thơ mà bỏ qua tầng nhấn mạnh và tầng cảm xúc."
+      ]
+    },
+    {
+      "id": "co_yen_doc_hieu_thong_diep",
+      "profile": "co_yen_van9",
+      "source": "teacher",
+      "type": "doc_hieu_van_dung",
+      "grade": "6-12",
+      "title": "Cô Yến - Đọc hiểu Vận dụng: Nêu bài học / thông điệp hoặc bày tỏ quan điểm",
+      "word_limit": "80-130 chữ",
+      "max_points": 1.0,
+      "steps": [
+        {
+          "order": 1,
+          "name": "Khẳng định rõ quan điểm hoặc nêu thông điệp cầu khiến",
+          "points": "0,25 điểm",
+          "instruction": "Nếu hỏi đồng tình/không đồng tình: khẳng định dứt khoát quan điểm. Nếu hỏi thông điệp/bài học: diễn đạt thành mệnh đề giáo dục bắt đầu tự nhiên với cần, nên, hãy."
+        },
+        {
+          "order": 2,
+          "name": "Lí giải sâu sắc và nêu hành động cụ thể",
+          "points": "0,75 điểm",
+          "instruction": "Lí giải vì sao chọn quan điểm/thông điệp ấy (nhận ra, thấu hiểu điều gì) và gắn với 3-4 hành động cụ thể, thiết thực của bản thân."
+        }
+      ],
+      "avoid": [
+        "Không viết khẩu hiệu sáo rỗng thiếu lí giải và thiếu hành động cụ thể."
+      ]
+    },
+    {
+      "id": "co_yen_doc_hieu_truyen_ngoi_ke_chu_de",
+      "profile": "co_yen_van9",
+      "source": "teacher",
+      "type": "doc_hieu_truyen",
+      "grade": "6-12",
+      "title": "Cô Yến - Đọc hiểu Truyện: Nhân vật chính, Ngôi kể (tác dụng 3 phía), Chủ đề và Chi tiết",
+      "word_limit": "60-110 chữ",
+      "max_points": 1.0,
+      "steps": [
+        {
+          "order": 1,
+          "name": "Nhận diện chính xác yếu tố truyện",
+          "points": "0,25 điểm",
+          "instruction": "Gọi đúng tên nhân vật chính, ngôi kể (thứ nhất xưng 'tôi' / thứ ba giấu mình), chủ đề hoặc chi tiết tiêu biểu."
+        },
+        {
+          "order": 2,
+          "name": "Nêu căn cứ hoặc biểu hiện trong văn bản",
+          "points": "0,25 điểm",
+          "instruction": "Chỉ ra căn cứ cụ thể từ cốt truyện, hành động, lời nói, chi tiết và điểm nhìn trần thuật."
+        },
+        {
+          "order": 3,
+          "name": "Phân tích tác dụng / ý nghĩa trên 3 phía",
+          "points": "0,5 điểm",
+          "instruction": "Tác dụng ngôi kể: đối với nhân vật, đối với tác phẩm (chủ đề), đối với người đọc. Ý nghĩa chi tiết: thể hiện vẻ đẹp gì -> khẳng định điều gì -> gửi gắm ước mơ/thông điệp gì."
+        }
+      ],
+      "avoid": [
+        "Không kể lại cốt truyện dài dòng thay cho chỉ ra căn cứ và tác dụng."
+      ]
+    },
+    {
+      "id": "co_yen_doc_hieu_truyen_nhan_vat",
+      "profile": "co_yen_van9",
+      "source": "teacher",
+      "type": "doc_hieu_nhan_vat",
+      "grade": "6-12",
+      "title": "Cô Yến - Đọc hiểu Truyện: Nhận xét phẩm chất, tính cách nhân vật (7 phương diện)",
+      "word_limit": "70-110 chữ",
+      "max_points": 1.0,
+      "steps": [
+        {
+          "order": 1,
+          "name": "Soi biểu hiện qua các phương diện nhân vật",
+          "points": "0,5 điểm",
+          "instruction": "Bám 7 phương diện (lai lịch, ngoại hình, hành động, lời nói, suy nghĩ, tâm trạng, quan hệ với nhân vật khác) để chọn 2-3 chi tiết tiêu biểu nhất."
+        },
+        {
+          "order": 2,
+          "name": "Gọi tên phẩm chất, tính cách bằng hệ tính từ chuẩn xác",
+          "points": "0,5 điểm",
+          "instruction": "Chốt rõ 2-3 tính từ chính xác phù hợp độ tuổi, nghề nghiệp, ứng xử cộng đồng của nhân vật."
+        }
+      ],
+      "avoid": [
+        "Không nhận xét cảm tính thiếu căn cứ từ lời nói, hành động của nhân vật."
+      ]
+    },
+    {
+      "id": "co_yen_doc_hieu_nghi_luan",
+      "profile": "co_yen_van9",
+      "source": "teacher",
+      "type": "doc_hieu_nghi_luan",
+      "grade": "8-12",
+      "title": "Cô Yến - Đọc hiểu Văn bản Nghị luận (Luận đề, Luận điểm, Lí lẽ, Bằng chứng, Phản biện)",
+      "word_limit": "60-120 chữ",
+      "max_points": 1.0,
+      "steps": [
+        {
+          "order": 1,
+          "name": "Nhận diện chính xác yếu tố lập luận",
+          "points": "0,25-0,5 điểm",
+          "instruction": "Luận đề: viết thành 1 câu ngắn từ nhan đề/từ khóa. Luận điểm: bám câu chủ đề mỗi đoạn. Lí lẽ: trả lời câu hỏi 'Vì sao?'. Bằng chứng: phân loại đúng bằng chứng NLXH hay NLVH."
+        },
+        {
+          "order": 2,
+          "name": "Phân tích mối quan hệ hoặc tác dụng trên 3 mặt",
+          "points": "0,5-0,75 điểm",
+          "instruction": "Đánh giá tính sắc bén của lí lẽ, tính xác thực của bằng chứng, trật tự sắp xếp và tác dụng đối với văn bản (làm sáng tỏ luận điểm), tác giả (thái độ, tài lập luận) và người đọc."
+        }
+      ],
+      "avoid": [
+        "Không nhầm lẫn giữa lí lẽ (lời giải thích) với bằng chứng (con số, câu chuyện, sự kiện thực tế)."
+      ]
+    },
+    {
+      "id": "co_yen_doc_hieu_thong_tin",
+      "profile": "co_yen_van9",
+      "source": "teacher",
+      "type": "doc_hieu_thong_tin",
+      "grade": "7-12",
+      "title": "Cô Yến - Đọc hiểu Văn bản Thông tin (Sapo, Thông tin cơ bản/chi tiết, Phi ngôn ngữ)",
+      "word_limit": "60-110 chữ",
+      "max_points": 1.0,
+      "steps": [
+        {
+          "order": 1,
+          "name": "Nhận diện đúng yếu tố văn bản thông tin",
+          "points": "0,25-0,5 điểm",
+          "instruction": "Sapo: ngay dưới nhan đề, in đậm nghiêng. Thông tin cơ bản: từ nhan đề, sapo, đề mục. Thông tin chi tiết: số liệu, mô tả cụ thể. Phương tiện phi ngôn ngữ: ảnh, bảng, biểu đồ, sơ đồ, kí hiệu."
+        },
+        {
+          "order": 2,
+          "name": "Nêu tác dụng / vai trò cả Hình thức và Nội dung",
+          "points": "0,5-0,75 điểm",
+          "instruction": "Hình thức: thu hút thị giác, tăng tính khoa học, mạch lạc, độ tin cậy. Nội dung: gợi mở và cụ thể hóa thông tin chính, truyền tải trực quan giúp người đọc hiểu nhanh và nhớ lâu."
+        }
+      ],
+      "avoid": [
+        "Không chỉ gọi tên phương tiện phi ngôn ngữ mà quên tách rõ tác dụng hình thức và nội dung."
+      ]
+    },
+    {
+      "id": "co_yen_doan_phan_tich_doan_tho",
+      "profile": "co_yen_van9",
+      "source": "teacher",
+      "type": "doan_nlvh",
+      "grade": "9",
+      "title": "Cô Yến - Đoạn văn 200 chữ phân tích đoạn thơ (4 tầng nghĩa + 3 yếu tố nghệ thuật)",
+      "word_limit": "180-250 chữ (đúng 1 đoạn văn, tuyệt đối không xuống dòng)",
+      "max_points": 2.0,
+      "require_single_paragraph": true,
+      "require_quotes": true,
+      "steps": [
+        {
+          "order": 1,
+          "name": "Mở đoạn",
+          "points": "0,25 điểm",
+          "instruction": "Giới thiệu vị trí đoạn thơ, tên bài thơ, tên tác giả và nội dung chính (chủ đề)."
+        },
+        {
+          "order": 2,
+          "name": "Phân tích nội dung Ý 1 (2 tầng nghĩa)",
+          "points": "0,35 điểm",
+          "instruction": "Đưa 1-2 bằng chứng (từ ngữ, hình ảnh, câu thơ) và lí giải tự nhiên đủ Tầng 1 (miêu tả/hình dung) và Tầng 2 (nhấn mạnh phẩm chất, tâm tư)."
+        },
+        {
+          "order": 3,
+          "name": "Phân tích nội dung Ý 2 (2 tầng nghĩa) + Khái quát tình cảm tác giả (Tầng 3)",
+          "points": "0,4 điểm",
+          "instruction": "Đưa bằng chứng ý 2, lí giải 2 tầng nghĩa rồi khái quát tình cảm, cảm xúc của nhân vật trữ tình/tác giả."
+        },
+        {
+          "order": 4,
+          "name": "Chuyển ý & Phân tích 3 yếu tố Đặc sắc nghệ thuật",
+          "points": "0,5 điểm",
+          "instruction": "Chuyển ý mềm mại sang nghệ thuật; phân tích 3 yếu tố tiêu biểu: thể thơ, giọng điệu gắn với vần cụ thể và nhịp thơ, biện pháp tu từ nổi bật hoặc hệ thống hình ảnh."
+        },
+        {
+          "order": 5,
+          "name": "Kết đoạn (Tầng 4: Thông điệp/Bài học) + Hình thức, diễn đạt",
+          "points": "0,5 điểm",
+          "instruction": "Gửi gắm bài học, thông điệp nhân sinh sâu sắc; đảm bảo đúng 1 đoạn văn liền mạch, giọng văn chân thành, chuẩn chính tả."
+        }
+      ],
+      "avoid": [
+        "Không xuống dòng tách đoạn.",
+        "Không để lộ nhãn kỹ thuật như '(Tầng nghĩa 1)', '(Chuyển ý)' trong bản sạch gửi học sinh.",
+        "Không lặp mở đoạn khuôn sáo kiểu 'Tựa một bản hòa ca...' ở nhiều bài."
+      ]
+    },
+    {
+      "id": "co_yen_doan_cam_nghi_bai_tho",
+      "profile": "co_yen_van9",
+      "source": "teacher",
+      "type": "doan_cam_nghi_tho",
+      "grade": "9",
+      "title": "Cô Yến - Đoạn văn 200 chữ ghi lại cảm nghĩ về một bài thơ (3 phần/chi tiết)",
+      "word_limit": "180-250 chữ (đúng 1 đoạn văn, giàu cảm xúc biểu cảm)",
+      "max_points": 2.0,
+      "require_single_paragraph": true,
+      "require_quotes": true,
+      "steps": [
+        {
+          "order": 1,
+          "name": "Mở đoạn",
+          "points": "0,25 điểm",
+          "instruction": "Tên bài thơ, tác giả + ấn tượng cảm xúc bao trùm + nội dung/hình ảnh chính."
+        },
+        {
+          "order": 2,
+          "name": "Trình bày cảm nghĩ về 3-4 phương diện ấn tượng nhất",
+          "points": "1,25 điểm",
+          "instruction": "Chọn 3-4 ý nổi bật (hình ảnh thiên nhiên/con người, tình cảm trong bài, BPTT, giọng điệu, thể thơ). Mỗi chi tiết đi mượt 3 phần: bộc lộ cảm xúc -> nêu căn cứ trong bài -> suy nghĩ 2 tầng nghĩa."
+        },
+        {
+          "order": 3,
+          "name": "Kết đoạn",
+          "points": "0,5 điểm",
+          "instruction": "Khẳng định lại tình cảm bài thơ khơi gợi hoặc thông điệp nhận được; diễn đạt giàu rung động tự nhiên."
+        }
+      ],
+      "avoid": [
+        "Không biến đoạn cảm nghĩ thành phân tích khô khan; không dùng câu cảm thán giả tạo, quá đà."
+      ]
+    },
+    {
+      "id": "co_yen_doan_phan_tich_chu_de",
+      "profile": "co_yen_van9",
+      "source": "teacher",
+      "type": "doan_nlvh_chu_de",
+      "grade": "9",
+      "title": "Cô Yến - Đoạn văn 200 chữ phân tích nội dung chủ đề tác phẩm",
+      "word_limit": "180-250 chữ (đúng 1 đoạn văn)",
+      "max_points": 2.0,
+      "require_single_paragraph": true,
+      "require_quotes": true,
+      "steps": [
+        {
+          "order": 1,
+          "name": "Mở đoạn",
+          "points": "0,25 điểm",
+          "instruction": "Giới thiệu tên tác phẩm, tác giả và nêu trực tiếp chủ đề (luận điểm chính)."
+        },
+        {
+          "order": 2,
+          "name": "Phân tích 2-3 phương diện nội dung làm sáng tỏ chủ đề",
+          "points": "1,0 điểm",
+          "instruction": "Mỗi phương diện có bằng chứng (câu thơ/hình ảnh/từ khóa) kèm lí lẽ phân tích 2 tầng nghĩa."
+        },
+        {
+          "order": 3,
+          "name": "Khái quát nghệ thuật gọn trong 1 câu",
+          "points": "0,25 điểm",
+          "instruction": "Chốt gọn thể thơ, ngôn ngữ, hình ảnh, biện pháp tu từ đã nâng đỡ chủ đề."
+        },
+        {
+          "order": 4,
+          "name": "Kết đoạn",
+          "points": "0,5 điểm",
+          "instruction": "Rút ra bài học/thông điệp gợi ra từ chủ đề; chuẩn hình thức và diễn đạt."
+        }
+      ],
+      "avoid": [
+        "Không sa đà kể chi tiết thừa làm mất cân đối giữa các phương diện nội dung."
+      ]
+    },
+    {
+      "id": "co_yen_doan_dac_sac_nghe_thuat",
+      "profile": "co_yen_van9",
+      "source": "teacher",
+      "type": "doan_nlvh_nghe_thuat",
+      "grade": "9",
+      "title": "Cô Yến - Đoạn văn 200 chữ phân tích nét đặc sắc nghệ thuật (Thơ / Truyện)",
+      "word_limit": "180-250 chữ (đúng 1 đoạn văn)",
+      "max_points": 2.0,
+      "require_single_paragraph": true,
+      "require_quotes": true,
+      "steps": [
+        {
+          "order": 1,
+          "name": "Mở đoạn",
+          "points": "0,25 điểm",
+          "instruction": "Tên tác phẩm, tác giả + nhận xét khái quát về đặc sắc nghệ thuật."
+        },
+        {
+          "order": 2,
+          "name": "Phân tích 3 phương diện nghệ thuật đặc trưng thể loại",
+          "points": "1,25 điểm",
+          "instruction": "Với Thơ: (1) thể thơ, giọng điệu, vần nhịp; (2) nghệ thuật chọn hình ảnh; (3) biện pháp tu từ/kiểu câu. Với Truyện: (1) xây dựng cốt truyện; (2) nghệ thuật xây dựng nhân vật; (3) tình huống truyện/ngôi kể. Mỗi ý đủ bằng chứng + lí lẽ."
+        },
+        {
+          "order": 3,
+          "name": "Kết đoạn",
+          "points": "0,5 điểm",
+          "instruction": "Khái quát giá trị nghệ thuật trong việc làm nổi bật chủ đề (bắt buộc), thể hiện tài năng tác giả và sức sống lâu bền của tác phẩm."
+        }
+      ],
+      "avoid": [
+        "Không chỉ liệt kê tên biện pháp nghệ thuật mà quên phân tích hiệu quả biểu đạt chủ đề."
+      ]
+    },
+    {
+      "id": "co_yen_doan_phan_tich_nhan_vat",
+      "profile": "co_yen_van9",
+      "source": "teacher",
+      "type": "doan_nlvh_nhan_vat",
+      "grade": "9",
+      "title": "Cô Yến - Đoạn văn 200 chữ phân tích đặc điểm nhân vật truyện",
+      "word_limit": "180-250 chữ (đúng 1 đoạn văn)",
+      "max_points": 2.0,
+      "require_single_paragraph": true,
+      "require_quotes": true,
+      "steps": [
+        {
+          "order": 1,
+          "name": "Mở đoạn",
+          "points": "0,25 điểm",
+          "instruction": "Tên nhân vật, tên truyện, tác giả + đặc điểm, phẩm chất nổi bật của nhân vật."
+        },
+        {
+          "order": 2,
+          "name": "Phân tích 2 bằng chứng làm rõ phẩm chất + Khái quát đại diện",
+          "points": "0,75 điểm",
+          "instruction": "Đưa 2 bằng chứng (hành động, lời nói, suy nghĩ, bước ngoặt) kèm lí lẽ phân tích sâu; khái quát nhân vật đại diện cho kiểu người/tầng lớp nào."
+        },
+        {
+          "order": 3,
+          "name": "Chuyển ý & Đánh giá nghệ thuật xây dựng nhân vật (2-3 yếu tố)",
+          "points": "0,5 điểm",
+          "instruction": "Nhận xét 2-3 yếu tố: các phương diện khắc họa, miêu tả diễn biến tâm lí, ngôn ngữ đối thoại/độc thoại nội tâm, đặt vào tình huống đặc biệt."
+        },
+        {
+          "order": 4,
+          "name": "Kết đoạn",
+          "points": "0,5 điểm",
+          "instruction": "Nêu thông điệp ý nghĩa rút ra qua nhân vật; diễn đạt mạch lạc, giàu cảm xúc."
+        }
+      ],
+      "avoid": [
+        "Không kể lại toàn bộ cốt truyện thay cho phân tích tính cách và nghệ thuật xây dựng nhân vật."
+      ]
+    },
+    {
+      "id": "co_yen_doan_nlxh_suy_nghi",
+      "profile": "co_yen_van9",
+      "source": "teacher",
+      "type": "doan_nlxh",
+      "grade": "9",
+      "title": "Cô Yến - Đoạn văn NLXH 200 chữ trình bày suy nghĩ về vấn đề đời sống",
+      "word_limit": "180-250 chữ (đúng 1 đoạn văn)",
+      "max_points": 2.0,
+      "require_single_paragraph": true,
+      "require_quotes": false,
+      "steps": [
+        {
+          "order": 1,
+          "name": "Mở đoạn (1 câu)",
+          "points": "0,25 điểm",
+          "instruction": "Nêu trực tiếp luận điểm bám từ khóa đề."
+        },
+        {
+          "order": 2,
+          "name": "Giải thích vấn đề (1 câu) & Lí lẽ làm rõ (2-3 câu)",
+          "points": "0,5 điểm",
+          "instruction": "Cắt nghĩa gọn khái niệm và đưa 2-3 câu lí lẽ sâu sắc giải thích vai trò/ý nghĩa."
+        },
+        {
+          "order": 3,
+          "name": "Bằng chứng xác thực & Phân tích bằng chứng (3-4 câu)",
+          "points": "0,5 điểm",
+          "instruction": "Nêu 1 bằng chứng thật theo trục Ai/Ở đâu/Làm gì/Thành tựu và 1 câu phân tích ý nghĩa bằng chứng."
+        },
+        {
+          "order": 4,
+          "name": "Trao đổi mở rộng (2-3 câu) & Kết đoạn (1-2 câu)",
+          "points": "0,75 điểm",
+          "instruction": "Lật ngược/mở rộng nếu thiếu phẩm chất đó rồi chốt ý bám từ khóa đề và bài học nhận thức."
+        }
+      ],
+      "avoid": [
+        "Không viết khuôn sáo 'chìa khóa vàng mở cánh cửa thành công' lặp đi lặp lại; không dùng dẫn chứng mơ hồ."
+      ]
+    },
+    {
+      "id": "co_yen_doan_nlxh_giai_phap",
+      "profile": "co_yen_van9",
+      "source": "teacher",
+      "type": "doan_nlxh_giai_phap",
+      "grade": "9",
+      "title": "Cô Yến - Đoạn văn NLXH 200 chữ trình bày giải pháp",
+      "word_limit": "180-250 chữ (đúng 1 đoạn văn)",
+      "max_points": 2.0,
+      "require_single_paragraph": true,
+      "require_quotes": false,
+      "steps": [
+        {
+          "order": 1,
+          "name": "Mở đoạn (1 câu) & Phân tích gọn vấn đề (3 câu)",
+          "points": "0,5 điểm",
+          "instruction": "Nêu tính nghiêm trọng của vấn đề (1 câu), sau đó nêu cực gọn: thực trạng (1 câu) - nguyên nhân cốt lõi (1 câu) - hậu quả (1 câu)."
+        },
+        {
+          "order": 2,
+          "name": "Nêu và phân tích 1 giải pháp trọng tâm (5 vế)",
+          "points": "1,0 điểm",
+          "instruction": "Gọi tên giải pháp + đối tượng thực hiện -> cách thực hiện cụ thể (2-3 câu) + phương tiện hỗ trợ -> bằng chứng xác thực chứng minh tính khả thi (1-2 câu) -> lí lẽ rút ra ý nghĩa (1 câu)."
+        },
+        {
+          "order": 3,
+          "name": "Kết đoạn (1-2 câu)",
+          "points": "0,5 điểm",
+          "instruction": "Chốt lợi ích khi duy trì giải pháp, bám sát từ khóa đề."
+        }
+      ],
+      "avoid": [
+        "Không tự bịa tên tổ chức hay số liệu nghiên cứu chưa xác thực."
+      ]
+    },
+    {
+      "id": "co_yen_bai_nlxh_van_de_can_giai_quyet",
+      "profile": "co_yen_van9",
+      "source": "teacher",
+      "type": "bai_nlxh",
+      "grade": "9",
+      "title": "Cô Yến - Bài văn NLXH 600 chữ về vấn đề cần giải quyết (Giải pháp 1/2-2/3 Thân bài + Hiệu quả & Khả thi)",
+      "word_limit": "580-780 chữ (bố cục 3 phần, Thân bài tách đoạn rõ 2 Luận điểm lớn)",
+      "max_points": 4.0,
+      "require_single_paragraph": false,
+      "require_quotes": false,
+      "solution_ratio_min": 0.45,
+      "steps": [
+        {
+          "order": 1,
+          "name": "Mở bài (3-4 câu)",
+          "points": "0,5 điểm",
+          "instruction": "Dẫn dắt từ bối cảnh đời sống/số liệu/sự kiện -> nêu tính nghiêm trọng, cấp bách của vấn đề -> khẳng định mục đích cần tìm giải pháp."
+        },
+        {
+          "order": 2,
+          "name": "Thân bài - Giải thích (cung cấp thông tin)",
+          "points": "0,25 điểm",
+          "instruction": "Định nghĩa khái niệm dùng hệ từ 'là' + nêu 2-3 biểu hiện cụ thể quan sát thấy trong đời sống + chốt ý chuyển sang phân tích."
+        },
+        {
+          "order": 3,
+          "name": "Thân bài - Luận điểm 1: Phân tích vấn đề (Thực trạng - Nguyên nhân - Hậu quả)",
+          "points": "0,75 điểm",
+          "instruction": "Triển khai gọn mà sắc 3 lí lẽ: (1) Thực trạng kèm bằng chứng thật và đánh giá quy mô; (2) 2-3 nguyên nhân cốt lõi chủ quan và khách quan; (3) Hậu quả trước mắt và lâu dài với cá nhân, cộng đồng kèm bằng chứng."
+        },
+        {
+          "order": 4,
+          "name": "Thân bài - Luận điểm 2: Hệ thống 3 Giải pháp khả thi (Trọng tâm 1/2 - 2/3 Thân bài)",
+          "points": "1,5 điểm",
+          "instruction": "Phân biệt rõ đề là vấn đề tích cực cần phát huy hay tiêu cực cần khắc phục; mỗi giải pháp tách 1 đoạn riêng (đủ 3 giải pháp theo barem Lớp 9 mới 22,5/35/42,5) và đi đủ 5 vế: (1) Tên giải pháp + đối tượng thực hiện; (2) Cách thực hiện cụ thể; (3) Phương tiện/công cụ hỗ trợ; (4) Bằng chứng thực tế thuyết phục; (5) Lí lẽ đánh giá rõ Tính hiệu quả và Tính khả thi, kèm trao đổi với ý kiến trái chiều."
+        },
+        {
+          "order": 5,
+          "name": "Kết bài, Chính tả & Sáng tạo",
+          "points": "1,0 điểm",
+          "instruction": "Khẳng định lại vấn đề, liên hệ bản thân và thông điệp hành động (0,25đ); chuẩn chính tả, ngữ pháp (0,25đ); giọng văn chân thực, lập luận sắc sảo, dẫn chứng mới và đáng tin cậy (0,5đ)."
+        }
+      ],
+      "avoid": [
+        "Tuyệt đối không để phần Giải pháp ngắn hơn phần Phân tích vấn đề (phải đạt từ 1/2 đến 2/3 Thân bài).",
+        "Không nêu giải pháp kiểu khẩu hiệu chung chung mà thiếu cách thực hiện cụ thể và thiếu đánh giá Tính hiệu quả + Tính khả thi.",
+        "Không chép nguyên xi 1 câu mẫu nhận xét hiệu quả/khả thi lặp lại y hệt giữa Giải pháp 1, 2 và 3."
+      ]
+    },
+    {
+      "id": "default_bai_nlvh_tho_600",
+      "profile": "default",
+      "source": "default",
+      "type": "bai_nlvh_tho",
+      "grade": "8-12",
+      "title": "Bài văn NLVH 600 chữ phân tích tác phẩm/đoạn trích Thơ (áp dụng 4 tầng nghĩa)",
+      "word_limit": "550-750 chữ (bố cục 3 phần rõ ràng)",
+      "max_points": 4.0,
+      "require_single_paragraph": false,
+      "require_quotes": true,
+      "steps": [
+        {
+          "order": 1,
+          "name": "Mở bài",
+          "points": "0,5 điểm",
+          "instruction": "Giới thiệu tác giả, tác phẩm/đoạn trích và nêu khái quát chủ đề, giá trị nội dung nghệ thuật."
+        },
+        {
+          "order": 2,
+          "name": "Thân bài - Khái quát chung",
+          "points": "0,25 điểm",
+          "instruction": "Vị trí đoạn trích, hoàn cảnh sáng tác (nếu cần), chủ đề và mạch cảm xúc bao trùm."
+        },
+        {
+          "order": 3,
+          "name": "Thân bài - Hệ thống 2-3 luận điểm phân tích theo 4 tầng nghĩa",
+          "points": "1,75 điểm",
+          "instruction": "Bám bố cục khổ thơ hoặc mạch tâm trạng; trích thơ chính xác, phân tích từ ngữ, hình ảnh, vần nhịp và BPTT đi qua đủ các tầng nghĩa."
+        },
+        {
+          "order": 4,
+          "name": "Thân bài - Đánh giá đặc sắc nghệ thuật & tư tưởng",
+          "points": "0,5 điểm",
+          "instruction": "Tổng hợp thành công nghệ thuật đặc trưng thể thơ và tấm lòng, thông điệp tác giả."
+        },
+        {
+          "order": 5,
+          "name": "Kết bài, Chính tả & Sáng tạo",
+          "points": "1,0 điểm",
+          "instruction": "Khẳng định sức sống tác phẩm, cảm nhận đọng lại; chuẩn chính tả và giọng văn tinh tế."
+        }
+      ],
+      "avoid": [
+        "Không diễn xuôi thơ mà thiếu bình giá tín hiệu nghệ thuật."
+      ]
+    },
+    {
+      "id": "default_bai_nlvh_truyen_600",
+      "profile": "default",
+      "source": "default",
+      "type": "bai_nlvh_truyen",
+      "grade": "8-12",
+      "title": "Bài văn NLVH 600 chữ phân tích tác phẩm/đoạn trích Truyện",
+      "word_limit": "550-750 chữ (bố cục 3 phần rõ ràng)",
+      "max_points": 4.0,
+      "require_single_paragraph": false,
+      "require_quotes": true,
+      "steps": [
+        {
+          "order": 1,
+          "name": "Mở bài",
+          "points": "0,5 điểm",
+          "instruction": "Giới thiệu tác giả, tác phẩm truyện và nêu vấn đề nghị luận (nhân vật hoặc chủ đề)."
+        },
+        {
+          "order": 2,
+          "name": "Thân bài - Khái quát cốt truyện và tình huống truyện",
+          "points": "0,25 điểm",
+          "instruction": "Nêu cực gọn tình huống truyện hoặc bối cảnh câu chuyện."
+        },
+        {
+          "order": 3,
+          "name": "Thân bài - Phân tích nhân vật / hệ thống chi tiết đắt giá",
+          "points": "1,75 điểm",
+          "instruction": "Phân tích 2-3 luận điểm qua hành động, lời nói, diễn biến nội tâm, mối quan hệ nhân vật và khái quát kiểu người đại diện."
+        },
+        {
+          "order": 4,
+          "name": "Thân bài - Đánh giá nghệ thuật kể chuyện & thông điệp",
+          "points": "0,5 điểm",
+          "instruction": "Nhận xét cốt truyện, tình huống, ngôi kể, ngôn ngữ nhân vật và giá trị nhân văn."
+        },
+        {
+          "order": 5,
+          "name": "Kết bài, Chính tả & Sáng tạo",
+          "points": "1,0 điểm",
+          "instruction": "Khẳng định giá trị tác phẩm, thông điệp gửi người đọc; diễn đạt mạch lạc, sâu sắc."
+        }
+      ],
+      "avoid": [
+        "Không kể lại toàn bộ cốt truyện thay cho phân tích nhân vật và nghệ thuật."
+      ]
+    },
+    {
+      "id": "thcs_doc_hieu_thuc_hanh_tieng_viet",
+      "profile": "co_yen_van9",
+      "source": "teacher",
+      "type": "doc_hieu_tieng_viet",
+      "grade": "6-9",
+      "title": "Thực hành Tiếng Việt trong Đọc hiểu (Nhận diện chính xác + Tác dụng 2 mặt trong văn cảnh)",
+      "word_limit": "40-100 chữ",
+      "max_points": 1.0,
+      "steps": [
+        {
+          "order": 1,
+          "name": "Gọi đúng tên đơn vị Tiếng Việt và trích dẫn nguyên văn",
+          "points": "0,25-0,5 điểm",
+          "instruction": "Gọi chính xác tên tiểu loại Tiếng Việt (từ láy, từ tượng hình/tượng thanh, trợ từ, thán từ, thành phần biệt lập tình thái/cảm thán/gọi đáp/phụ chú, câu rút gọn, câu đặc biệt, câu ghép chính phụ/đẳng lập, điển tích điển cố, cách dẫn trực tiếp/gián tiếp, đảo ngữ, điệp thanh...) và trích đúng từ ngữ/câu chứa đơn vị đó trong dấu ngoặc kép cong."
+        },
+        {
+          "order": 2,
+          "name": "Phân tích hiệu quả diễn đạt và nội dung cảm xúc (nếu câu 1,0đ)",
+          "points": "0,5 điểm",
+          "instruction": "Nêu tác dụng về hình thức (tạo nhịp điệu, sự cô đọng, gợi hình, nhấn mạnh tiêu điểm thông báo hoặc liên kết câu) gắn chặt với nội dung (khắc họa cảnh vật, trạng thái nhân vật và bộc lộ thái độ, tình cảm của tác giả)."
+        }
+      ],
+      "avoid": [
+        "Không gọi tên chung chung thiếu tiểu loại (ví dụ phải ghi rõ thành phần phụ chú thay vì chỉ ghi thành phần biệt lập).",
+        "Không quên trích từ ngữ biểu hiện trong văn bản."
+      ]
+    },
+    {
+      "id": "thcs_bai_nlxh_tu_tuong_dao_li",
+      "profile": "default",
+      "source": "default",
+      "type": "bai_nlxh_dao_li",
+      "grade": "7-12",
+      "title": "Bài văn NLXH 600 chữ bàn về một tư tưởng, đạo lí / phẩm chất lối sống / quan niệm",
+      "word_limit": "550-780 chữ (bố cục 3 phần rõ ràng)",
+      "max_points": 4.0,
+      "require_single_paragraph": false,
+      "require_quotes": false,
+      "steps": [
+        {
+          "order": 1,
+          "name": "Mở bài (3-4 câu)",
+          "points": "0,5 điểm",
+          "instruction": "Dẫn dắt tự nhiên, nêu trực tiếp tư tưởng đạo lí hoặc trích nguyên văn ý kiến đề bài và khẳng định giá trị đúng đắn của vấn đề."
+        },
+        {
+          "order": 2,
+          "name": "Thân bài - Giải thích và nêu biểu hiện",
+          "points": "0,5 điểm",
+          "instruction": "Giải thích từ khóa, nghĩa tường minh - hàm ẩn của ý kiến/phẩm chất và nêu 2-3 biểu hiện gần gũi trong đời sống."
+        },
+        {
+          "order": 3,
+          "name": "Thân bài - Bàn luận ý nghĩa & Chứng minh trên 2 bình diện (Cá nhân & Cộng đồng)",
+          "points": "1,5 điểm",
+          "instruction": "Phân tích sâu vì sao tư tưởng/phẩm chất đó cần thiết với sự trưởng thành của cá nhân và sự gắn kết, văn minh của xã hội; đưa 1-2 bằng chứng người thật việc thật tiêu biểu và phân tích sát luận điểm."
+        },
+        {
+          "order": 4,
+          "name": "Thân bài - Mở rộng, phản đề hai chiều",
+          "points": "0,5 điểm",
+          "instruction": "Phê phán lối sống trái ngược (ích kỉ, vô ơn, hèn nhát...) đồng thời đặt giới hạn tỉnh táo để không rơi vào cực đoan."
+        },
+        {
+          "order": 5,
+          "name": "Kết bài, Bài học hành động, Chính tả & Sáng tạo",
+          "points": "1,0 điểm",
+          "instruction": "Khẳng định lại giá trị vấn đề, rút ra bài học nhận thức và hành động cụ thể của bản thân; chuẩn chính tả, giọng văn chân thành."
+        }
+      ],
+      "avoid": [
+        "Không áp máy móc khung 'Thực trạng - Nguyên nhân - Hậu quả - 3 Giải pháp' của bài hiện tượng tiêu cực sang bài tư tưởng đạo lí."
+      ]
+    },
+    {
+      "id": "thcs_bai_ke_lai_trai_nghiem_6_8",
+      "profile": "default",
+      "source": "default",
+      "type": "bai_tu_su_trai_nghiem",
+      "grade": "6-8",
+      "title": "Bài văn Tự sự (Lớp 6-8): Kể lại một trải nghiệm của bản thân / chuyến đi / sự việc có thật",
+      "word_limit": "450-650 chữ (ngôi thứ nhất xưng tôi/em)",
+      "max_points": 4.0,
+      "require_single_paragraph": false,
+      "require_quotes": false,
+      "steps": [
+        {
+          "order": 1,
+          "name": "Mở bài (Ngôi thứ nhất)",
+          "points": "0,5 điểm",
+          "instruction": "Dùng ngôi thứ nhất giới thiệu trải nghiệm/chuyến đi đáng nhớ và ấn tượng sâu đậm nhất."
+        },
+        {
+          "order": 2,
+          "name": "Thân bài - Hoàn cảnh và chuỗi sự việc có cao trào",
+          "points": "2,0 điểm",
+          "instruction": "Giới thiệu thời gian, không gian, nhân vật liên quan; kể diễn biến hợp lí từ mở đầu -> phát triển -> tình huống cao trào/bước ngoặt -> kết thúc, kết hợp miêu tả cảnh sắc, cử chỉ và biểu cảm nội tâm."
+        },
+        {
+          "order": 3,
+          "name": "Thân bài - Ý nghĩa, bài học nhận ra sau trải nghiệm",
+          "points": "0,5 điểm",
+          "instruction": "Bộc lộ suy ngẫm chân thật về điều bản thân thấu hiểu hoặc trưởng thành sau câu chuyện."
+        },
+        {
+          "order": 4,
+          "name": "Kết bài, Chính tả & Sáng tạo",
+          "points": "1,0 điểm",
+          "instruction": "Khẳng định giá trị kỉ niệm đối với hiện tại; lời văn trong sáng, giàu cảm xúc tự nhiên đúng lứa tuổi."
+        }
+      ],
+      "avoid": [
+        "Không kể liệt kê khô khan như bản tường trình thiếu chi tiết miêu tả và cảm xúc nội tâm."
+      ]
+    },
+    {
+      "id": "thcs_bai_dong_vai_ke_truyen_6_9",
+      "profile": "default",
+      "source": "default",
+      "type": "bai_dong_vai_sang_tao",
+      "grade": "6-9",
+      "title": "Bài văn Tự sự sáng tạo (Lớp 6, 9): Đóng vai nhân vật kể lại cổ tích / Viết truyện sáng tạo",
+      "word_limit": "450-650 chữ (nhất quán ngôi thứ nhất)",
+      "max_points": 4.0,
+      "require_single_paragraph": false,
+      "require_quotes": false,
+      "steps": [
+        {
+          "order": 1,
+          "name": "Mở bài (Hóa thân vào nhân vật)",
+          "points": "0,5 điểm",
+          "instruction": "Xưng 'tôi/ta' nhất quán với vai nhân vật đã chọn, tự giới thiệu và dẫn dắt vào câu chuyện."
+        },
+        {
+          "order": 2,
+          "name": "Thân bài - Kể diễn biến từ điểm nhìn người trong cuộc",
+          "points": "2,5 điểm",
+          "instruction": "Đảm bảo các sự kiện chính và chủ đề nhân văn của truyện gốc (nếu đóng vai cổ tích); sáng tạo thêm lời độc thoại nội tâm, tâm trạng vui buồn và miêu tả sinh động các chi tiết kì ảo/tình huống."
+        },
+        {
+          "order": 3,
+          "name": "Kết bài, Chính tả & Sáng tạo",
+          "points": "1,0 điểm",
+          "instruction": "Khép lại câu chuyện và rút ra thông điệp nhân sinh từ góc nhìn nhân vật; diễn đạt hấp dẫn."
+        }
+      ],
+      "avoid": [
+        "Không bị trượt điểm nhìn từ ngôi thứ nhất sang ngôi thứ ba giữa chừng.",
+        "Không xuyên tạc cốt truyện làm mất giá trị nhân văn của truyện cổ tích."
+      ]
+    },
+    {
+      "id": "thcs_bai_bieu_cam_ta_canh_6_7",
+      "profile": "default",
+      "source": "default",
+      "type": "bai_bieu_cam",
+      "grade": "6-7",
+      "title": "Bài văn Biểu cảm về con người, sự việc (Lớp 7) & Tả cảnh sinh hoạt (Lớp 6)",
+      "word_limit": "450-650 chữ",
+      "max_points": 4.0,
+      "require_single_paragraph": false,
+      "require_quotes": false,
+      "steps": [
+        {
+          "order": 1,
+          "name": "Mở bài",
+          "points": "0,5 điểm",
+          "instruction": "Giới thiệu đối tượng (người thân, thầy cô, sự việc hoặc cảnh sinh hoạt) và nêu cảm xúc bao trùm."
+        },
+        {
+          "order": 2,
+          "name": "Thân bài - Triển khai mạch cảm xúc / bức tranh sinh hoạt",
+          "points": "2,5 điểm",
+          "instruction": "Biểu lộ tình cảm chân thành qua các nét ấn tượng (đôi bàn tay, ánh mắt, lời dạy, kỉ niệm sâu sắc) hoặc tả bao quát đến chi tiết hoạt động con người trong cảnh sinh hoạt; dùng tự sự và miêu tả làm nền khơi gợi cảm xúc."
+        },
+        {
+          "order": 3,
+          "name": "Kết bài, Chính tả & Sáng tạo",
+          "points": "1,0 điểm",
+          "instruction": "Khẳng định tình cảm yêu thương, biết ơn và lời tự hứa; từ ngữ gợi hình, giàu rung động."
+        }
+      ],
+      "avoid": [
+        "Không sa đà kể lể sự việc dài dòng lấn át mạch cảm xúc biểu cảm."
+      ]
+    },
+    {
+      "id": "thcs_bai_thuyet_minh_6_9",
+      "profile": "default",
+      "source": "default",
+      "type": "bai_thuyet_minh",
+      "grade": "6-9",
+      "title": "Bài văn Thuyết minh THCS (Sự kiện lễ hội / Quy tắc trò chơi / Hiện tượng tự nhiên / Danh thắng, di tích)",
+      "word_limit": "500-750 chữ",
+      "max_points": 4.0,
+      "require_single_paragraph": false,
+      "require_quotes": false,
+      "steps": [
+        {
+          "order": 1,
+          "name": "Mở bài",
+          "points": "0,5 điểm",
+          "instruction": "Giới thiệu rõ đối tượng thuyết minh và nêu ấn tượng, vị trí hoặc tầm quan trọng khái quát."
+        },
+        {
+          "order": 2,
+          "name": "Thân bài - Trình bày tri thức khách quan theo trình tự khoa học",
+          "points": "2,5 điểm",
+          "instruction": "Triển khai mạch lạc theo đặc trưng đối tượng (nguồn gốc/vị trí -> cấu trúc/quy trình/nguyên nhân khoa học -> các phương diện/hạng mục tiêu biểu -> giá trị văn hóa/thực tiễn và cách bảo tồn/ứng phó), kết hợp hài hòa yếu tố miêu tả, biểu cảm chừng mực."
+        },
+        {
+          "order": 3,
+          "name": "Kết bài, Chính tả & Sáng tạo",
+          "points": "1,0 điểm",
+          "instruction": "Khẳng định ý nghĩa đối tượng thuyết minh với đời sống; thông tin chính xác 100%, hành văn rõ ràng, hấp dẫn."
+        }
+      ],
+      "avoid": [
+        "Không tự bịa đặt số liệu lịch sử, địa lí hay giải thích sai bản chất khoa học của hiện tượng tự nhiên."
+      ]
+    },
+    {
+      "id": "thcs_bai_nlvh_tho_duong_luat_trao_phung_8",
+      "profile": "default",
+      "source": "default",
+      "type": "bai_nlvh_duong_luat",
+      "grade": "8-9",
+      "title": "Bài văn NLVH phân tích Thơ Đường luật (Thất ngôn bát cú / Tứ tuyệt) & Thơ Trào phúng",
+      "word_limit": "550-750 chữ",
+      "max_points": 4.0,
+      "require_single_paragraph": false,
+      "require_quotes": true,
+      "steps": [
+        {
+          "order": 1,
+          "name": "Mở bài",
+          "points": "0,5 điểm",
+          "instruction": "Giới thiệu tác giả, bài thơ và khái quát giá trị nội dung - nghệ thuật."
+        },
+        {
+          "order": 2,
+          "name": "Thân bài - Khái quát thể thơ, niêm luật, bố cục",
+          "points": "0,25 điểm",
+          "instruction": "Xác định rõ thể thất ngôn bát cú hay tứ tuyệt Đường luật, đề tài và bố cục Đề - Thực - Luận - Kết (hoặc Khai - Thừa - Chuyển - Hợp)."
+        },
+        {
+          "order": 3,
+          "name": "Thân bài - Phân tích theo bố cục gắn đặc trưng thi pháp",
+          "points": "1,75 điểm",
+          "instruction": "Bình sâu từ ngữ đắt giá (nhãn tự), từ tượng hình/tượng thanh, phép đối chỉnh ở hai câu Thực - Luận, đảo ngữ, bút pháp tả cảnh ngụ tình (hoặc thủ pháp phóng đại, chơi chữ, mỉa mai sắc sảo nếu là thơ trào phúng)."
+        },
+        {
+          "order": 4,
+          "name": "Thân bài - Đánh giá nghệ thuật & tấm lòng nhà thơ",
+          "points": "0,5 điểm",
+          "instruction": "Tổng hợp vẻ đẹp hàm súc 'ý tại ngôn ngoại' và tâm sự thời thế, nhân cách của thi nhân."
+        },
+        {
+          "order": 5,
+          "name": "Kết bài, Chính tả & Sáng tạo",
+          "points": "1,0 điểm",
+          "instruction": "Khẳng định sức sống bài thơ; chuẩn chính tả, giọng văn tinh tế."
+        }
+      ],
+      "avoid": [
+        "Không bỏ qua phân tích phép đối và niêm luật đặc trưng của thơ Đường luật."
+      ]
+    },
+    {
+      "id": "thcs_hsg_nlvh_nhan_dinh_li_luan",
+      "profile": "default",
+      "source": "default",
+      "type": "bai_hsg_nlvh",
+      "grade": "8-9",
+      "title": "Bài văn Học sinh giỏi Văn THCS (12,0 điểm): Giải thích & chứng minh nhận định lí luận văn học",
+      "word_limit": "900-1400 chữ (bài thi HSG 120-150 phút)",
+      "max_points": 12.0,
+      "require_single_paragraph": false,
+      "require_quotes": true,
+      "steps": [
+        {
+          "order": 1,
+          "name": "Mở bài & Giải thích nhận định",
+          "points": "2,5 điểm",
+          "instruction": "Dẫn dắt có chiều sâu mĩ học, trích nguyên văn nhận định (1,0đ); cắt nghĩa từng từ khóa lí luận và chốt vấn đề cốt lõi của nhận định (1,5đ)."
+        },
+        {
+          "order": 2,
+          "name": "Bàn luận cơ sở lí luận văn học",
+          "points": "2,0 điểm",
+          "instruction": "Dùng tri thức đặc trưng văn chương (quy luật phản ánh thẩm mĩ, vai trò cá tính sáng tạo nhà văn, sự đồng sáng tạo của người đọc) lí giải vì sao nhận định đúng đắn."
+        },
+        {
+          "order": 3,
+          "name": "Chứng minh sâu sắc qua tác phẩm ngoài SGK theo luận điểm",
+          "points": "5,5 điểm",
+          "instruction": "Chia thành 2-3 luận điểm bám sát từng vế của nhận định; phân tích quyện chặt nội dung tư tưởng và hình thức nghệ thuật đặc trưng thể loại, có liên hệ so sánh mở rộng tinh tế."
+        },
+        {
+          "order": 4,
+          "name": "Đánh giá mở rộng, Bài học sáng tác - tiếp nhận & Sáng tạo",
+          "points": "2,0 điểm",
+          "instruction": "Phản biện/bổ sung làm đầy nhận định, nêu bài học cho người cầm bút và bạn đọc (1,0đ); văn phong giàu chất suy tưởng, cảm xúc thẩm mĩ và chuẩn mực ngữ pháp (1,0đ)."
+        }
+      ],
+      "avoid": [
+        "Không sa đà phân tích tác phẩm dàn trải mà quên gắn kết làm sáng tỏ các từ khóa của nhận định lí luận."
+      ]
+    },
+    {
+      "id": "truong_doan_cam_nhan_hinh_anh_tho_6",
+      "profile": "default",
+      "source": "teacher",
+      "type": "doan_cam_nhan_tho_6",
+      "grade": "6-7",
+      "title": "Lớp 6 - Đoạn văn 7-10 câu cảm nhận một hình ảnh thơ (Câu 1 Viết - 2,0 điểm, barem a-đ)",
+      "word_limit": "7-10 câu (khoảng 90-140 chữ)",
+      "max_points": 2.0,
+      "require_single_paragraph": true,
+      "require_quotes": true,
+      "steps": [
+        {
+          "order": 1,
+          "name": "a. Đảm bảo yêu cầu hình thức, dung lượng đoạn văn",
+          "points": "0,25 điểm",
+          "instruction": "Viết đúng 1 đoạn văn liền mạch từ 7 đến 10 câu (lùi đầu dòng viết hoa, kết bằng dấu chấm, không xuống dòng)."
+        },
+        {
+          "order": 2,
+          "name": "b. Xác định đúng vấn đề cần cảm nhận",
+          "points": "0,25 điểm",
+          "instruction": "Nêu trực tiếp hình ảnh thơ và bài thơ, tác giả ở ngay câu mở đoạn."
+        },
+        {
+          "order": 3,
+          "name": "c. Triển khai vấn đề (Mở đoạn - Thân đoạn phân tích hình ảnh - Kết đoạn)",
+          "points": "1,0 điểm",
+          "instruction": "Mở đoạn: Nêu tên bài thơ, tác giả và cảm nhận chung. Thân đoạn: Trích câu thơ/hình ảnh, phân tích từ ngữ và biện pháp tu từ (so sánh, nhân hóa...) làm nổi bật vẻ đẹp bức tranh và tình cảm gia đình/quê hương. Kết đoạn: Khẳng định giá trị hình ảnh và rút ra bài học nhận thức, hành động."
+        },
+        {
+          "order": 4,
+          "name": "d. Chính tả, dùng từ, đặt câu",
+          "points": "0,25 điểm",
+          "instruction": "Đảm bảo chuẩn chính tả, ngữ pháp, ngữ nghĩa tiếng Việt, câu văn đúng cấu trúc."
+        },
+        {
+          "order": 5,
+          "name": "đ. Sáng tạo",
+          "points": "0,25 điểm",
+          "instruction": "Cách diễn đạt tự nhiên, trong sáng, giàu cảm xúc đúng tâm lí lứa tuổi lớp 6."
+        }
+      ],
+      "avoid": [
+        "Không viết quá dài thành 200-300 chữ khi đề Lớp 6 giới hạn 7-10 câu.",
+        "Không xuống dòng tách đoạn."
+      ]
+    },
+    {
+      "id": "truong_doan_nlxh_ngan_7_10_cau",
+      "profile": "default",
+      "source": "teacher",
+      "type": "doan_nlxh_ngan",
+      "grade": "6-7",
+      "title": "Lớp 7 - Đoạn văn NLXH 7-10 câu bàn về giá trị tình cảm / lối sống (Câu 1 Viết - 2,0 điểm, barem a-đ)",
+      "word_limit": "7-10 câu (khoảng 100-150 chữ)",
+      "max_points": 2.0,
+      "require_single_paragraph": true,
+      "require_quotes": false,
+      "steps": [
+        {
+          "order": 1,
+          "name": "a. Đảm bảo yêu cầu hình thức đoạn văn",
+          "points": "0,25 điểm",
+          "instruction": "Trình bày đúng 1 đoạn văn ngắn khoảng 7 đến 10 câu, liên kết mạch lạc."
+        },
+        {
+          "order": 2,
+          "name": "b. Xác định đúng vấn đề nghị luận",
+          "points": "0,25 điểm",
+          "instruction": "Nêu trực tiếp vấn đề nghị luận (như ý nghĩa của tình yêu gia đình, lòng biết ơn, sẻ chia...)."
+        },
+        {
+          "order": 3,
+          "name": "c. Triển khai vấn đề (Mở đoạn - Giải thích, Ý nghĩa, Phê phán, Bài học - Kết đoạn)",
+          "points": "1,0 điểm",
+          "instruction": "Mở đoạn: Giới thiệu trực tiếp vấn đề. Thân đoạn: Giải thích ngắn gọn từ khóa; phân tích ý nghĩa đối với mỗi người kèm dẫn chứng gần gũi; phê phán biểu hiện vô tâm/trái ngược; rút ra bài học cụ thể. Kết đoạn: Khẳng định lại cần trân trọng, gìn giữ giá trị ấy."
+        },
+        {
+          "order": 4,
+          "name": "d. Chính tả, dùng từ, đặt câu",
+          "points": "0,25 điểm",
+          "instruction": "Đảm bảo chuẩn chính tả, ngữ pháp, ngữ nghĩa tiếng Việt."
+        },
+        {
+          "order": 5,
+          "name": "đ. Sáng tạo",
+          "points": "0,25 điểm",
+          "instruction": "Diễn đạt mạch lạc, giàu sức thuyết phục, suy nghĩ chân thành."
+        }
+      ],
+      "avoid": [
+        "Không biến đoạn ngắn 7-10 câu thành bài văn nhiều đoạn dài dòng."
+      ]
+    },
+    {
+      "id": "truong_doan_cam_xuc_tho_4_chu_300_chu_7",
+      "profile": "default",
+      "source": "teacher",
+      "type": "doan_cam_xuc_tho_4_chu",
+      "grade": "7",
+      "title": "Lớp 7 - Đoạn văn 300 chữ ghi lại cảm xúc về bài thơ 4 chữ / 5 chữ (Câu 2 Viết - 4,0 điểm, barem a-đ)",
+      "word_limit": "280-350 chữ (đúng 1 đoạn văn)",
+      "max_points": 4.0,
+      "require_single_paragraph": true,
+      "require_quotes": true,
+      "steps": [
+        {
+          "order": 1,
+          "name": "a. Đảm bảo yêu cầu hình thức đoạn văn",
+          "points": "0,25 điểm",
+          "instruction": "Viết đúng 1 đoạn văn liền mạch khoảng 300 chữ (hình thức đoạn văn, không ngắt xuống dòng)."
+        },
+        {
+          "order": 2,
+          "name": "b. Xác định đúng yêu cầu của đề",
+          "points": "0,5 điểm",
+          "instruction": "Ghi lại cảm xúc chân thực về một đoạn thơ hoặc bài thơ 4 chữ / 5 chữ đã đọc."
+        },
+        {
+          "order": 3,
+          "name": "c. Triển khai vấn đề (Mở đoạn - Thân đoạn - Kết đoạn)",
+          "points": "2,5 điểm",
+          "instruction": "1. Mở đoạn: Giới thiệu tên bài thơ, tác giả và cảm xúc bao trùm. 2. Thân đoạn: Trình bày cảm xúc về nội dung, hình ảnh thơ mộc mạc; chỉ ra từ ngữ đặc sắc (từ láy...), biện pháp tu từ, nhịp điệu thơ 4 chữ và phân tích tác dụng biểu cảm; nêu cảm xúc riêng hoặc bài học rút ra. 3. Kết đoạn: Khẳng định tình cảm, ấn tượng sâu đậm của bản thân về bài thơ."
+        },
+        {
+          "order": 4,
+          "name": "d. Chính tả, ngữ pháp",
+          "points": "0,25 điểm",
+          "instruction": "Đảm bảo chuẩn chính tả, ngữ pháp tiếng Việt."
+        },
+        {
+          "order": 5,
+          "name": "đ. Sáng tạo",
+          "points": "0,5 điểm",
+          "instruction": "Bố cục đoạn văn mạch lạc, lời văn giàu rung cảm tự nhiên và tinh tế."
+        }
+      ],
+      "avoid": [
+        "Không tách thành bài văn 3 đoạn khi đề yêu cầu viết ĐOẠN VĂN ghi lại cảm xúc.",
+        "Không diễn xuôi từng dòng thơ mà quên bình giá biện pháp tu từ và nhịp điệu."
+      ]
+    },
+    {
+      "id": "truong_bai_ke_tham_quan_di_tich_8",
+      "profile": "default",
+      "source": "teacher",
+      "type": "bai_ke_tham_quan_di_tich",
+      "grade": "8",
+      "title": "Lớp 8 - Bài văn kể lại một chuyến đi tham quan di tích lịch sử, văn hóa (Câu 2 - 4,0 điểm, barem a-đ)",
+      "word_limit": "500-700 chữ",
+      "max_points": 4.0,
+      "require_single_paragraph": false,
+      "require_quotes": false,
+      "steps": [
+        {
+          "order": 1,
+          "name": "a. Đảm bảo bố cục và dung lượng bài văn tự sự",
+          "points": "0,25 điểm",
+          "instruction": "Đủ bố cục 3 phần Mở bài, Thân bài, Kết bài cân đối, dung lượng khoảng 500 đến 700 chữ."
+        },
+        {
+          "order": 2,
+          "name": "b. Xác định đúng yêu cầu của đề",
+          "points": "0,5 điểm",
+          "instruction": "Kể lại bằng ngôi thứ nhất một chuyến đi tham quan di tích lịch sử, văn hóa."
+        },
+        {
+          "order": 3,
+          "name": "c. Triển khai vấn đề (Mở bài - Thân bài kết hợp miêu tả, thuyết minh - Kết bài)",
+          "points": "2,5 điểm",
+          "instruction": "Mở bài: Giới thiệu khái quát chuyến tham quan di tích và cảm xúc ban đầu. Thân bài: Kể cụ thể diễn biến chuyến đi theo trình tự (chuẩn bị, đường đi, các điểm dừng chân, hoạt động chính), đồng thời thuyết minh thông tin lịch sử xác thực và miêu tả kiến trúc, cảnh vật, không khí trang nghiêm của di tích. Kết bài: Nêu cảm xúc, suy nghĩ và ý thức giữ gìn di sản."
+        },
+        {
+          "order": 4,
+          "name": "d. Diễn đạt",
+          "points": "0,25 điểm",
+          "instruction": "Đảm bảo chuẩn chính tả, dùng từ, ngữ pháp tiếng Việt."
+        },
+        {
+          "order": 5,
+          "name": "đ. Sáng tạo",
+          "points": "0,5 điểm",
+          "instruction": "Bố cục mạch lạc, lời văn chân thật, sinh động, giàu cảm xúc tự hào dân tộc."
+        }
+      ],
+      "avoid": [
+        "Không tự bịa đặt niên đại lịch sử hoặc biến bài kể chuyến đi thành văn thuyết minh khô khan thiếu yếu tố kể và miêu tả."
+      ]
+    }
+  ]
+}
