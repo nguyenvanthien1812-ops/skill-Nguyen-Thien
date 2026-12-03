@@ -10,7 +10,8 @@ description: >-
   + Kể tham quan di tích lịch sử văn hóa, Lớp 9 Truyện truyền kì + Song thất lục bát + quy tắc bắt chéo CV 6462), khóa chặt thể loại
   16 kỳ kiểm tra lớp 6–9 Kết nối tri thức, hỗ trợ tạo Đề tương tự hoặc Cặp Đề Song Song (Đề A / Đề B) từ file đề/đề cương có sẵn
   (.docx/.docm/.doc/.pdf/ảnh), Văn phong Con người giàu cảm xúc (0% ký hiệu AI, 0% mùi AI) và xuất tách 3 file Word chuẩn mực.
-  Kích hoạt khi người dùng yêu cầu: tạo đề Ngữ văn, tạo đề Văn tương tự, tạo cặp đề Văn song song, tạo đề cương ôn tập Ngữ văn,
+  Kích hoạt khi người dùng yêu cầu: tạo đề Ngữ văn, tạo cho tôi một đề Ngữ văn, tạo đề Ngữ văn giữa học kì, tạo đề Ngữ văn cuối học kì,
+  ra đề Ngữ văn, soạn đề Ngữ văn, tạo đề Văn tương tự, tạo cặp đề Văn song song, tạo đề cương ôn tập Ngữ văn,
   lập ma trận đặc tả Ngữ văn, tạo đề Ngữ văn 6/7/8/9/12, nạp công thức viết văn vào bộ nhớ, viết bài mẫu theo công thức,
   chấm bài văn theo công thức, thẩm định đề Ngữ văn, hoặc nhắc tới "môn Văn", "Ngữ văn 6/7/8/9/10/11/12", "ôn thi vào 10 môn Văn",
   "đề học sinh giỏi Văn", "đề cương văn", "công thức viết đoạn", "công thức nghị luận".
@@ -37,12 +38,22 @@ Skill này phục vụ toàn diện công tác ra đề kiểm tra, soạn đề
 
 ---
 
-## 1. Kịch Bản Dẫn Dắt Ngắn Gọn Khi Giáo Viên Nhắn Câu Lệnh Mồi
+## 1. Quy Trình Hỏi Thông Minh (Thuận Tiện Tối Đa) & 6 Tiêu Chuẩn Tự Động Ra Đề Tốt Nhất
 
-Khi giáo viên chỉ nhắn câu lệnh mồi ngắn (như *"Tôi muốn tạo đề Văn"*, *"Tạo đề Ngữ văn 6/7/8/9/12"*, *"Tạo đề Văn tương tự từ file này"*, *"Tạo cặp đề Văn song song"*, *"Làm đề cương ôn tập Văn"*, *"Lập ma trận đặc tả Ngữ văn"*, *"Giải đề Văn này theo công thức Cô Yến"*, *"Chấm bài văn theo công thức"*, *"Thẩm định đề Ngữ văn"*, *"Nạp công thức viết văn vào bộ nhớ"*), hỏi ngắn gọn tối đa **3 thông tin** *(không bao giờ hỏi bộ SGK, mặc định 100% Tự luận; chi tiết mẫu câu lệnh có sẵn trong [HUONG_DAN_CHO_GIAO_VIEN.txt](./HUONG_DAN_CHO_GIAO_VIEN.txt) và [CAM_NANG_CAU_LENH_NGU_VAN.docx](./CAM_NANG_CAU_LENH_NGU_VAN.docx))*:
-1. **Loại sản phẩm & Nguồn:** Tạo Đề mới từ đầu, soạn **Đề cương ôn tập 4 phần**, hay dựa trên **file đề có sẵn** (`.docx`/`.docm`/`.doc`/`.pdf`/ảnh -> chọn **1 đề tương tự** hoặc **cặp 2 đề độc lập song song A/B**).
-2. **Khối lớp & Kỳ kiểm tra:** Lớp 6, 7, 8, 9, 12 hay Ôn vào 10 — Giữa kì I / Cuối kì I / Giữa kì II / Cuối kì II (hoặc đề riêng HSKT theo TT 89/2026).
-3. **Hướng đề & Bài mẫu:** Thuận hay Đảo trục (bắt chéo CV 6462); xuất 1 bài mẫu chuẩn hay phân hóa cả 2 mức Cơ bản & Nâng cao.
+### A. Quy tắc Hỏi Thông Minh 1-Chạm (Chỉ hỏi phần còn thiếu, tuyệt đối không hỏi lại mặc định)
+Mặc định sẵn (KHÔNG hỏi lại): SGK **Kết nối tri thức với cuộc sống**, **100% Tự luận (`7 câu = 10,0đ`, `90 phút`)**, tự động xuất đủ **3 file Word** (`1_DE_VA_HDC` kèm Ma trận – Đặc tả – HDC mở 5 mục `a–đ` + `2_BAI_MAU_SACH` phân hóa **2 mức Cơ bản & Nâng cao** + `3_PHAN_TICH_BUOC_AN_DIEM` bám công thức Cô Yến / Trường THCS):
+- **Đã đủ Khối lớp + Kỳ kiểm tra** *(ví dụ: "Tạo cho tôi một đề Ngữ văn 9 cuối học kì 1", "Làm đề Văn 8 giữa kì 1")* hoặc kèm file gốc: **KHÔNG hỏi thêm bất kỳ câu nào — chạy thẳng từ A đến Z xuất đủ 3 file Word đạt chuẩn cao nhất!** *(Chỉ làm Cặp Đề A/B khi giáo viên nói thêm trong yêu cầu).*
+- **Chỉ thiếu đúng Khối lớp** *(ví dụ: "Tạo cho tôi một đề ngữ văn cuối học kì 1")*: Dùng `ask_question` hoặc hỏi **DUY NHẤT 1 CÂU NGẮN**: *"Thầy/Cô muốn ra đề cho Ngữ văn lớp mấy ạ (Lớp 6, 7, 8, 9 hay 12)?"* (kèm ghi chú mặc định sẽ xuất đủ 3 file Word chuẩn KNTT + bài mẫu 2 mức). Ngay khi giáo viên đáp số lớp -> chạy thẳng không hỏi lại!
+- **Chưa có cả Khối lớp lẫn Kỳ kiểm tra** *(ví dụ: "Tôi muốn tạo đề Văn")*: Hỏi gộp đúng 1 lượt **2 thông tin** (**Khối lớp nào?** và **Kỳ nào: Giữa HK1 / Cuối HK1 / Giữa HK2 / Cuối HK2 / Ôn vào 10 / HSG?**) hoặc mời kéo thả file đề gốc.
+*(Chi tiết toàn bộ câu lệnh mẫu tại [HUONG_DAN_CHO_GIAO_VIEN.txt](./HUONG_DAN_CHO_GIAO_VIEN.txt) và [CAM_NANG_CAU_LENH_NGU_VAN.docx](./CAM_NANG_CAU_LENH_NGU_VAN.docx)).*
+
+### B. 6 Tiêu Chuẩn Tự Động Để Luôn Ra Đề Tốt Nhất
+1. **Ngữ liệu xác thực 100%, giàu giá trị nhân văn:** Chỉ dùng văn bản thật có nguồn gốc rõ ràng ngoài SGK KNTT (Lớp 9 & 12 tránh mọi SGK Bộ GDĐT duyệt), tuyệt đối không tự bịa thơ/truyện tác giả ảo, có chú thích từ khó/điển tích; độ dài gọn vừa `90 phút` (`450–700` chữ cho Lớp 6–8; `~1.000` chữ tổng 2 phần cho Lớp 9 & 12).
+2. **Ma trận & thể loại chuẩn tuyệt đối:** Lớp 9 & 12 mặc định bảng Ma trận `matrix_style: "cv6462"` `11` cột (`22,5/35/42,5`) và bắt chéo Đọc–Viết; Lớp 6–8 mặc định Ma trận `25/35/40` và khóa thể loại từng kỳ (ví dụ Lớp 8 HK1 Đường luật + Tham quan di tích; Lớp 9 HK1 Truyện truyền kì / Song thất lục bát).
+3. **5 câu Đọc hiểu phân hóa thông minh & gắn PISA:** `2` câu NB `0,5đ/câu` chắc điểm + `2` câu TH `1,0đ/câu` (bắt buộc có `1` câu Tiếng Việt phân tích đủ `2–3` ý tác dụng) + `1` câu VD `1,0đ` định hướng PISA gắn tình huống thực tiễn gần gũi học sinh.
+4. **Phần Viết mới mẻ & Hướng dẫn chấm mở 5 mục `a–đ`:** Vấn đề NLXH thiết thực tránh sáo mòn; HDC tách đủ 5 mục `a–đ` và ghi rõ chấp nhận diễn đạt tương đương, trân trọng sáng tạo.
+5. **Tự động xuất Bài mẫu phân hóa 2 mức năng lực:** Bản Cơ bản (`7,5–8,0đ`) rõ ý dễ học cho học sinh đại trà + Bản Nâng cao (`9,25–10đ`) sâu sắc giàu cảm xúc, `0%` dấu vết AI.
+6. **Kiểm định kép 100% trước khi bàn giao:** Chạy `nguvan_auditor.py` (`exit=0`, `0` cảnh báo), `cham_bai_van.py check` và kết xuất PNG kiểm tra từng trang bằng `read_file`.
 
 ---
 

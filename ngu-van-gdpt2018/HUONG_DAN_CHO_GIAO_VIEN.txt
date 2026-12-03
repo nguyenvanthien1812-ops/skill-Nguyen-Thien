@@ -32,9 +32,14 @@ Bước 2: Nhấp đúp chuột vào file [ NAP_VAO_ANTIGRAVITY.bat ]
 --------------------------------------------------------------------------------
 PHẦN II: NHÓM CÂU LỆNH MỒI NGẮN GỌN (NHẮN 1 CÂU ĐỂ KÍCH HOẠT SKILL)
 --------------------------------------------------------------------------------
-Khi chưa muốn gõ dài, Thầy/Cô chỉ cần nhắn 1 trong các câu mồi sau vào ô chat,
-AI sẽ tự kích hoạt đúng chuyên gia Ngữ văn (mặc định SGK Kết nối tri thức và
-100% Tự luận) và hỏi lại đúng 3 thông tin cần thiết:
+Khi cần thao tác nhanh, Thầy/Cô chỉ cần nhắn 1 câu mồi:
+  + Nếu đã ghi rõ khối và kỳ (ví dụ: "Tạo cho tôi một đề Ngữ văn 9 cuối học kì 1"),
+    AI KHÔNG hỏi thêm gì nữa mà chạy thẳng ra đủ 3 file Word (Đề kèm Ma trận CV 6462
+    & HDC, Bài mẫu sạch 2 mức Cơ bản/Nâng cao, Phân tích bước ăn điểm).
+  + Nếu chưa ghi khối (ví dụ: "Tạo cho tôi một đề Ngữ văn cuối học kì 1"),
+    AI chỉ hỏi lại đúng 1 câu Khối lớp mấy (6, 7, 8, 9 hay 12) rồi làm ngay.
+
+Các câu mồi ngắn thường dùng:
   1. "Tôi muốn tạo đề Văn" hoặc "Tạo đề Ngữ văn 6/7/8/9/12"
   2. "Tạo đề Văn tương tự từ file này" hoặc "Tạo cặp đề Văn song song"
   3. "Làm đề cương ôn tập Văn" hoặc "Tạo đề cương ôn tập Ngữ văn"
